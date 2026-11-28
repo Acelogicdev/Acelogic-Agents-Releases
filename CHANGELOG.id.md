@@ -4,6 +4,26 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.36 - 29 November 2026
+
+Rilis ini membuat agent bisa membuat dokumen jadi dan menampilkannya langsung di aplikasi, membangun ulang tampilan dengan shadcn, dan menambahkan 16 skill bawaan.
+
+### Baru
+
+- Agent bisa membuat file lewat tool baru `generate_file`: PDF, DOCX, XLSX (beberapa sheet, format angka, tanggal, dan rumus), CSV, TSV, HTML, Markdown, TXT, JSON, XML, dan SVG. File disimpan di workspace aktif, atau di folder Dokumen bila tidak ada workspace. Tool ini tidak tersedia pada mode Read-only.
+- Panel pratinjau menampilkan file PDF, XLSX, CSV/TSV, dan DOCX. File baru langsung terbuka di pratinjau, dan kartunya di chat punya ikon Pratinjau, Tampilkan di folder, dan Buka di aplikasi lain.
+- 16 skill bawaan baru dari koleksi `claude-skills` (Gleb Kalinin, MIT): `agent-cli`, `app-map`, `balanced`, `cms-migration-checklist`, `feature-factory`, `font-features`, `repo-prep`, `repo-publish`, `research-to-integration`, `tdd`, `tufte-report`, `typography`, `ui-tokens`, `user-journeys`, `versioned-release`, dan `whitepaper-audit`. Total skill bawaan kini 52.
+
+### Diubah
+
+- Chat dibangun ulang dengan shadcn: pesan baru menempel di dekat atas dan jawaban mengalir di bawahnya, gulir otomatis berhenti saat Anda menggulir, dan kotak pesan, lampiran, layar awal, serta pertanyaan agent tampil baru. Pertanyaan agent selalu menyediakan jawaban bebas.
+- Topbar, kedua sidebar, pohon file, pemberitahuan pembaruan, dan dialog kepercayaan workspace memakai komponen yang sama. Obrolan dikelompokkan per waktu, Simpan dan Hapus semua pindah ke menu, dan panel agen menampilkan statusnya dalam satu daftar.
+- Pengaturan punya tata letak baru: navigasi dikelompokkan menjadi Model, Agen, dan Aplikasi, grup kecil dengan label di kiri dan kontrol di kanan, dan satu tombol Terapkan atau Simpan per grup. Menghapus koneksi, skill, atau server MCP dikonfirmasi lewat dialog aplikasi.
+
+### Diperbaiki
+
+- Langkah-langkah dalam giliran yang punya lebih dari satu grup aktivitas tidak lagi tertukar di layar.
+
 ## 1.0.35 - 28 November 2026
 
 Rilis ini membuat setiap chat baru dimulai dengan konteks jauh lebih kecil, menyertakan skill platform Acelogic sebagai skill bawaan, dan menghentikan perintah shell panjang yang terpotong di tengah jalan.

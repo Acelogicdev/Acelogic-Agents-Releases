@@ -4,6 +4,26 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.36 - 29 November 2026
+
+This release lets the agent create finished documents and preview them in the app, rebuilds the interface on shadcn, and adds 16 built-in skills.
+
+### New
+
+- The agent can create files with the new `generate_file` tool: PDF, DOCX, XLSX (several sheets, number formats, dates, and formulas), CSV, TSV, HTML, Markdown, TXT, JSON, XML, and SVG. Files are saved in the active workspace, or in the Documents folder when there is none. The tool is not available in Read-only mode.
+- The preview panel shows PDF, XLSX, CSV/TSV, and DOCX files. A new file opens in the preview by itself, and its card in the chat has Preview, Show in folder, and Open in another app icons.
+- 16 new built-in skills from the `claude-skills` collection (Gleb Kalinin, MIT): `agent-cli`, `app-map`, `balanced`, `cms-migration-checklist`, `feature-factory`, `font-features`, `repo-prep`, `repo-publish`, `research-to-integration`, `tdd`, `tufte-report`, `typography`, `ui-tokens`, `user-journeys`, `versioned-release`, and `whitepaper-audit`. There are now 52 built-in skills.
+
+### Changed
+
+- The chat was rebuilt on shadcn: a new message settles near the top and the reply streams in below it, auto-scroll stops when you scroll away, and the message box, attachments, start screen, and agent questions have a new look. Agent questions always offer a free-text answer.
+- The top bar, both sidebars, the file tree, update notifications, and the workspace trust dialog use the same components. Chats are grouped by date, Save and Delete all moved to a menu, and the agent panel shows its status in one list.
+- Settings have a new layout: navigation grouped into Models, Agent, and Application, small groups with the label on the left and the control on the right, and one Apply or Save button per group. Deleting a connection, skill, or MCP server asks for confirmation in the app.
+
+### Fixed
+
+- Steps in a turn with more than one activity group are no longer mixed up on screen.
+
 ## 1.0.35 - 28 November 2026
 
 This release makes every new chat start with a much smaller context, bundles the Acelogic platform skills, and stops long shell commands from being cut off.
