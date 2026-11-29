@@ -4,6 +4,31 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.40 - 30 November 2026
+
+Rilis ini menambahkan impor MCP dari file JSON dan pengaturan temperature per model, merapikan halaman Pengaturan, dan membetulkan angka tok/s di statistik pesan.
+
+### Baru
+
+- Impor server MCP dari satu atau beberapa file JSON: Pengaturan, Server MCP, Impor, Dari file JSON. Format Claude, Cursor, Windsurf, VS Code, Gemini CLI, dan OpenCode dikenali. Server langsung ditambahkan dan dihubungkan, dan nama yang sudah ada dilewati. Server lokal (stdio) menjalankan perintah dari file begitu diimpor, jadi impor hanya file yang Anda percaya.
+- Pengaturan lanjutan untuk tiap model di halaman Koneksi, berisi temperature: bawaan model, atau nilai kustom 0 sampai 2. Tidak tersedia untuk akun ChatGPT, dan model reasoning OpenAI mengabaikannya selama proses berpikir aktif.
+- Halaman Penghemat token menampilkan cara memasang RTK dan Headroom di sistem Anda bila belum terpasang, dengan perintah yang bisa disalin.
+- Skill dan alat dikelompokkan per kategori, dan alat MCP per server. Tiap kelompok bisa dibuka dan ditutup.
+
+### Diubah
+
+- Aplikasi tidak lagi selalu mengirim temperature 0,7 ke provider kustom; yang dipakai bawaan model. Jawaban dari model yang sama bisa terasa berbeda. Pilih Kustom 0,7 untuk kembali seperti sebelumnya.
+- Format thinking dan panjang konteks dipindah ke Pengaturan lanjutan.
+
+### Diperbaiki
+
+- Kotak teks panjang, seperti konfigurasi MCP, instruksi, skill, dan kotak pesan, bisa digulir tanpa harus diperbesar.
+- tok/s di statistik pesan kini hanya menghitung waktu model menghasilkan token, gabungan semua langkah. Sebelumnya waktu menunggu prompt dan menjalankan tool membuatnya jauh terlalu rendah. Token keluaran kini menjumlahkan semua langkah.
+
+### Batasan
+
+- tok/s disembunyikan bila tidak bisa diukur, misalnya saat router mengirim jawaban sekaligus atau jawabannya sangat pendek. Router yang menahan sebagian jawaban masih bisa menampilkan angka yang terlalu tinggi.
+
 ## 1.0.39 - 30 November 2026
 
 Rilis ini mematikan subagent supaya agent tidak lagi macet saat mendelegasikan pekerjaan, yang sering terjadi pada model lokal.

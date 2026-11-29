@@ -4,6 +4,31 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.40 - 30 November 2026
+
+This release adds MCP import from JSON files and a temperature setting per model, tidies the Settings pages, and corrects the tok/s figure in message statistics.
+
+### New
+
+- Import MCP servers from one or more JSON files: Settings, MCP servers, Import, From a JSON file. The formats of Claude, Cursor, Windsurf, VS Code, Gemini CLI, and OpenCode are recognized. Servers are added and connected right away, and names you already have are skipped. Local (stdio) servers run the command in the file as soon as they are imported, so only import files you trust.
+- Advanced settings for each model on the Connection page, with temperature: the model default, or a custom value from 0 to 2. Not available for ChatGPT accounts, and OpenAI reasoning models ignore it while thinking is on.
+- The Token saver page shows how to install RTK and Headroom on your system when they are missing, with commands you can copy.
+- Skills and tools are grouped by category, and MCP tools by server. Groups can be expanded and collapsed.
+
+### Changed
+
+- The app no longer always sends temperature 0.7 to custom providers; the model default is used. Answers from the same model may feel different. Choose Custom 0.7 to get the old behavior back.
+- Thinking format and context length moved to Advanced settings.
+
+### Fixed
+
+- Long text boxes, such as the MCP configuration, instructions, skills, and the message box, can be scrolled without making them larger.
+- tok/s in message statistics now counts only the time the model spends generating, across all steps. Before, waiting for the prompt and running tools made it far too low. Output tokens now add up all steps.
+
+### Known limits
+
+- tok/s is hidden when it cannot be measured, for example when a router sends the whole answer at once or the answer is very short. Routers that hold back part of an answer can still show a value that is too high.
+
 ## 1.0.39 - 30 November 2026
 
 This release turns off subagents so the agent no longer gets stuck when it hands work to one, which happened often with local models.

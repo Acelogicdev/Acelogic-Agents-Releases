@@ -104,7 +104,7 @@ Ambil versi terbaru di halaman **[Releases](https://github.com/Acelogicdev/Acelo
 
 - **39 skill bawaan** yang dimuat otomatis saat relevan, antara lain frontend-design, ui-ux-pro-max, react, nodejs, python, api-design, database-design, devops, testing, webapp-testing, mcp-builder, docx, pptx, xlsx, pdf, dan data-analysis. Anda juga bisa menambahkan skill sendiri.
 - **Embedding** (default Jina `jina-embeddings-v3`) memilih 5 skill paling relevan per pesan dan memberi agent tool `semantic_search` untuk mencari kode berdasarkan makna, bukan hanya kata yang persis sama.
-- **Server MCP** lewat stdio, HTTP, atau SSE. Konfigurasi bisa diimpor sekali klik dari Claude Code, Claude Desktop, Cursor, atau Windsurf, dan `.mcp.json` per proyek ikut dibaca.
+- **Server MCP** lewat stdio, HTTP, atau SSE. Konfigurasi bisa diimpor sekali klik dari Claude Code, Claude Desktop, Cursor, atau Windsurf, atau dari file JSON, dan `.mcp.json` per proyek ikut dibaca.
 
 ### Suara
 
@@ -207,4 +207,4 @@ Acelogic Agents is a desktop coding agent that works inside your project folder:
 - **Reader voice picker.** Choose female, male, or any installed voice and accent, six speaking styles, and speed and pitch sliders.
 - **More accurate on-device speech recognition.** Choose Whisper Base, Small, or Large v3 Turbo, with automatic language detection for mixed Indonesian and English.
 
-**Everything else:** file and shell tools with plan tracking, multiple workspace folders, Git, a built-in terminal, saved sessions, and auto context compaction. You also get 39 bundled skills, embedding-based skill routing and `semantic_search`, MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, and Windsurf, web search that works with local models, six themes, and silent auto-updates.
+**Everything else:** file and shell tools with plan tracking, multiple workspace folders, Git, a built-in terminal, saved sessions, and auto context compaction. You also get 39 bundled skills, embedding-based skill routing and `semantic_search`, MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, and Windsurf or from JSON files, web search that works with local models, six themes, and silent auto-updates.
