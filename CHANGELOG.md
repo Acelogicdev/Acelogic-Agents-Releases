@@ -4,6 +4,25 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.38 - 29 November 2026
+
+This release adds new themes and accent colors, lets you watch the model's full thinking as it streams, and fixes tool calls that appeared as text in the chat.
+
+### New
+
+- "Follow system" theme that switches between Dark and Light with Windows, and four new themes: Graphite, Aurora, Mist, and Sakura. Themes are now picked from preview cards.
+- Choose your own accent color: nine presets, a custom color, or the color of the theme. The shade is adjusted so it stays readable.
+- Settings, Preferences, Chat: "Show thinking expanded while it streams" (off by default). The full thinking stays open and follows the latest text while it is written, then collapses by itself. When it is on, the thinking of each earlier step is also kept in the activity group.
+
+### Changed
+
+- The default Dark and Light themes now use cool neutrals with an indigo accent instead of orange.
+
+### Fixed
+
+- With OpenAI-compatible providers, tool calls that a model writes as text (`<tool_call>`, `<function=...>`) no longer leak into the chat. They now run as real tool calls, and a mixed-up server prefix is corrected, including for your own MCP servers.
+- If the tool name does not match exactly one tool, the model gets an error and can try again. If a call still arrives as text, for example because it was cut off, that text is hidden and the agent is asked to call the tool again, at most twice per turn.
+
 ## 1.0.37 - 29 November 2026
 
 This release lets the agent read PDF, Word, and Excel files, and lets you add any folder to the workspace, with or without git.
