@@ -4,19 +4,6 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
-## 1.0.38 - 29 November 2026
-
-Rilis ini memperbaiki panggilan tool yang muncul sebagai teks di chat, dan menambahkan pilihan untuk melihat seluruh proses berpikir model saat streaming.
-
-### Baru
-
-- Pengaturan, Preferensi, Obrolan: "Buka proses berpikir saat streaming" (bawaan mati). Proses berpikir tampil lengkap dan mengikuti teks terbaru selagi ditulis, lalu menutup sendiri. Saat aktif, proses berpikir tiap langkah sebelumnya juga tersimpan di grup aktivitas.
-
-### Diperbaiki
-
-- Pada provider OpenAI-compatible, panggilan tool yang ditulis model sebagai teks (`<tool_call>`, `<function=...>`) tidak lagi bocor ke chat. Panggilan itu kini benar-benar dijalankan, dan awalan server yang tertukar dibetulkan, termasuk untuk server MCP milik Anda.
-- Bila nama tool tidak cocok dengan tepat satu tool, model menerima kesalahan dan bisa mencoba lagi. Bila panggilan tetap datang sebagai teks, misalnya karena terpotong, teksnya disembunyikan dan agent diminta memanggil tool itu lagi, paling banyak dua kali per giliran.
-
 ## 1.0.37 - 29 November 2026
 
 Rilis ini membuat agent bisa membaca file PDF, Word, dan Excel, dan ruang kerja menerima folder apa pun, dengan atau tanpa git.
