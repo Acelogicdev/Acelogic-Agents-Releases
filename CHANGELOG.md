@@ -4,6 +4,25 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.37 - 29 November 2026
+
+This release lets the agent read PDF, Word, and Excel files, and lets you add any folder to the workspace, with or without git.
+
+### New
+
+- The agent can read PDF (text per page), DOCX (headings, lists, and tables), and XLSX/XLSM (every sheet, values, and formulas) with the new `read_file_content` tool. It works with every provider and in every mode, including Read-only. Long files are read in parts; files can be up to 50 MB.
+- PDF, DOCX, and XLSX files attached to a chat are read the same way.
+- The workspace accepts any folder. The branch and git status appear by themselves when the folder uses git, even if you run `git init` later. The agent can add plain folders too.
+
+### Changed
+
+- Choosing a subfolder of a repository now opens that subfolder, with the branch of its repository, instead of the repository root.
+- In folders without git, semantic search skips files that start with a dot (such as `.env`) and key files.
+
+### Known limits
+
+- Scanned PDFs have no text to read because there is no OCR yet. Password-protected PDFs and the old `.doc` and `.xls` formats cannot be read.
+
 ## 1.0.36 - 29 November 2026
 
 This release lets the agent create finished documents and preview them in the app, rebuilds the interface on shadcn, and adds 16 built-in skills.

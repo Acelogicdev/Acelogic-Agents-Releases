@@ -4,6 +4,25 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.37 - 29 November 2026
+
+Rilis ini membuat agent bisa membaca file PDF, Word, dan Excel, dan ruang kerja menerima folder apa pun, dengan atau tanpa git.
+
+### Baru
+
+- Agent bisa membaca PDF (teks per halaman), DOCX (judul, daftar, dan tabel), serta XLSX/XLSM (semua sheet, nilai, dan rumus) lewat tool baru `read_file_content`. Tool ini jalan di semua provider dan semua mode, termasuk Read-only. File panjang dibaca bertahap; ukuran maksimum file 50 MB.
+- File PDF, DOCX, dan XLSX yang dilampirkan ke chat dibaca dengan cara yang sama.
+- Ruang kerja menerima folder apa pun. Branch dan status git muncul sendiri bila foldernya memakai git, juga saat `git init` dijalankan kemudian. Agent juga bisa menambahkan folder biasa.
+
+### Diubah
+
+- Memilih subfolder repo kini membuka subfolder itu sendiri, dengan branch repo induknya, bukan akar repo.
+- Di folder tanpa git, pencarian semantik melewati file berawalan titik (seperti `.env`) dan file kunci.
+
+### Batasan
+
+- PDF hasil scan belum bisa dibaca karena belum ada OCR. PDF berkata sandi serta format lama `.doc` dan `.xls` juga tidak bisa dibaca.
+
 ## 1.0.36 - 29 November 2026
 
 Rilis ini membuat agent bisa membuat dokumen jadi dan menampilkannya langsung di aplikasi, membangun ulang tampilan dengan shadcn, dan menambahkan 16 skill bawaan.
