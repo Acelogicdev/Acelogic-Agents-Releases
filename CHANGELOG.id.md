@@ -4,6 +4,19 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.39 - 30 November 2026
+
+Rilis ini mematikan subagent supaya agent tidak lagi macet saat mendelegasikan pekerjaan, yang sering terjadi pada model lokal.
+
+### Diubah
+
+- Agent tidak lagi memakai subagent, di semua provider dan mode. Setiap langkah dikerjakan sendiri di percakapan yang sama.
+- Skill TDD, Whitepaper Audit, App Map, dan Codebase Memory kini berjalan tanpa subagent.
+
+### Batasan
+
+- Pada skill TDD dan Whitepaper Audit, penulisan dan penilaian kini berbagi percakapan yang sama, jadi penilaiannya kurang independen. Untuk audit independen, jalankan di sesi baru.
+
 ## 1.0.38 - 29 November 2026
 
 Rilis ini menambahkan tema baru dan warna aksen, pilihan untuk melihat seluruh proses berpikir model saat streaming, dan memperbaiki panggilan tool yang muncul sebagai teks di chat.

@@ -4,6 +4,19 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.39 - 30 November 2026
+
+This release turns off subagents so the agent no longer gets stuck when it hands work to one, which happened often with local models.
+
+### Changed
+
+- The agent no longer uses subagents, with any provider and in any mode. It does every step itself in the same conversation.
+- The TDD, Whitepaper Audit, App Map, and Codebase Memory skills now work without subagents.
+
+### Known limits
+
+- In the TDD and Whitepaper Audit skills, writing and reviewing now share the same conversation, so the review is less independent. For an independent audit, run it in a new session.
+
 ## 1.0.38 - 29 November 2026
 
 This release adds new themes and accent colors, lets you watch the model's full thinking as it streams, and fixes tool calls that appeared as text in the chat.

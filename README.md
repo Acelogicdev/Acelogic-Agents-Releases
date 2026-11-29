@@ -88,7 +88,7 @@ Ambil versi terbaru di halaman **[Releases](https://github.com/Acelogicdev/Acelo
 ### Agent di workspace Anda
 
 - Membaca, mencari (glob dan grep), mengedit, dan menulis file, lalu menjalankan build atau test lewat shell dan memperbaiki error yang muncul sampai lolos.
-- Rencana kerja yang terlihat di atas kolom chat, subagent untuk tugas paralel, dan progres live dalam token/detik.
+- Rencana kerja yang terlihat di atas kolom chat dan progres live dalam token/detik.
 - Beberapa folder workspace sekaligus, panel Git (status, branch, checkout), terminal terintegrasi, dan riwayat sesi yang bisa disimpan lalu dibuka lagi.
 - Konteks dipadatkan otomatis saat pemakaian mencapai 75%, memori agent per workspace, dan instruksi kustom yang berlaku di semua percakapan.
 - Pengaturan reasoning effort dan tombol thinking untuk model yang mendukung, serta lampiran hingga 4 gambar untuk model vision.
@@ -207,4 +207,4 @@ Acelogic Agents is a desktop coding agent that works inside your project folder:
 - **Reader voice picker.** Choose female, male, or any installed voice and accent, six speaking styles, and speed and pitch sliders.
 - **More accurate on-device speech recognition.** Choose Whisper Base, Small, or Large v3 Turbo, with automatic language detection for mixed Indonesian and English.
 
-**Everything else:** file and shell tools with plan tracking and subagents, multiple workspace folders, Git, a built-in terminal, saved sessions, and auto context compaction. You also get 39 bundled skills, embedding-based skill routing and `semantic_search`, MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, and Windsurf, web search that works with local models, six themes, and silent auto-updates.
+**Everything else:** file and shell tools with plan tracking, multiple workspace folders, Git, a built-in terminal, saved sessions, and auto context compaction. You also get 39 bundled skills, embedding-based skill routing and `semantic_search`, MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, and Windsurf, web search that works with local models, six themes, and silent auto-updates.
