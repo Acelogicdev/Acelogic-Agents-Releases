@@ -4,6 +4,16 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.41 - 4 December 2026
+
+This release keeps long conversations responsive, silences the RTK hook warning, and clarifies `grep`/`rg` support in the token saver.
+
+### Fixed
+
+- The chat screen no longer slows down as the conversation grows: older messages are not re-parsed and re-rendered on every streaming chunk, activity summaries for previous turns are not recalculated, and tool duration timers only run while a tool is active.
+- The `[rtk] No hook installed` warning no longer appears in tool output when the RTK token saver is active; RTK still compresses output and records savings as before.
+- The token saver page now lists `rg` alongside `grep`, and the `grep` tool description clarifies that its patterns work like `grep`/`rg`.
+
 ## 1.0.40 - 30 November 2026
 
 This release adds MCP import from JSON files and a temperature setting per model, tidies the Settings pages, and corrects the tok/s figure in message statistics.

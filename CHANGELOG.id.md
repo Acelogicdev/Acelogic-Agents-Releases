@@ -4,6 +4,16 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.41 - 4 Desember 2026
+
+Rilis ini membuat percakapan panjang tetap ringan, membungkam peringatan hook RTK, dan memperjelas dukungan `grep`/`rg` di Penghemat token.
+
+### Diperbaiki
+
+- Layar obrolan tidak lagi melambat saat percakapan memanjang: pesan lama tidak diparse dan digambar ulang setiap potongan teks streaming, ringkasan grup aktivitas turn lama tidak dihitung ulang, dan timer durasi tool hanya berjalan selama tool aktif.
+- Peringatan `[rtk] No hook installed` tidak lagi muncul di keluaran tool saat Penghemat token RTK aktif; RTK tetap memadatkan output dan mencatat penghematan seperti biasa.
+- Halaman Penghemat token menyebut `rg` selain `grep`, dan keterangan tool `grep` menegaskan polanya setara `grep`/`rg`.
+
 ## 1.0.40 - 30 November 2026
 
 Rilis ini menambahkan impor MCP dari file JSON dan pengaturan temperature per model, merapikan halaman Pengaturan, dan membetulkan angka tok/s di statistik pesan.
