@@ -4,6 +4,15 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.42 - 4 Desember 2026
+
+Rilis ini menambahkan memori yang bertahan antarpercakapan, jadi agen mengingat preferensi dan keputusan penting di semua sesi.
+
+### Baru
+
+- Memori lintas sesi: tambah, ubah, hapus, dan bersihkan memori di Pengaturan, Memori. Memori disimpan oleh aplikasi, dikirim di setiap pesan baru, dan dipakai di semua percakapan, bukan terikat satu sesi.
+- Agen bisa menyimpan dan melupakan memori sendiri lewat tool `save_memory` dan `forget_memory` saat Anda menyampaikan preferensi, fakta, atau keputusan yang layak diingat, atau memintanya melupakan sesuatu.
+
 ## 1.0.41 - 4 Desember 2026
 
 Rilis ini membuat percakapan panjang tetap ringan, membungkam peringatan hook RTK, dan memperjelas dukungan `grep`/`rg` di Penghemat token.

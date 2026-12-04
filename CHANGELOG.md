@@ -4,6 +4,15 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.42 - 4 December 2026
+
+This release adds memory that lasts across conversations, so the agent keeps lasting preferences and decisions between sessions.
+
+### New
+
+- Memory across sessions: add, edit, delete, and clear memories in Settings, Memory. Memories are stored by the app, sent with every new message, and shared by every conversation instead of being tied to one session.
+- The agent can save and forget memories itself with the `save_memory` and `forget_memory` tools when you share a lasting preference, fact, or decision, or ask it to forget one.
+
 ## 1.0.41 - 4 December 2026
 
 This release keeps long conversations responsive, silences the RTK hook warning, and clarifies `grep`/`rg` support in the token saver.
