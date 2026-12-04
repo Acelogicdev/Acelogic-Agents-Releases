@@ -4,6 +4,16 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.43 - 4 Desember 2026
+
+Rilis ini membuat memori bekerja otomatis: agen menyimpan hal penting sendiri, dan Pengaturan kini hanya berisi sakelar aktif/nonaktif serta reset.
+
+### Diubah
+
+- Memori kini diisi oleh agen, bukan oleh Anda. Agen otomatis menyimpan preferensi, fakta, dan keputusan yang bertahan lama tanpa perlu diminta, lalu mengingatnya di semua percakapan.
+- Pengaturan, Memori kini hanya berisi Aktifkan memori dan Reset memori. Daftar manual serta tambah, ubah, dan hapus dihapus. Reset menghapus semua memori tersimpan.
+- Saat memori dimatikan, agen tidak membaca maupun menyimpan memori.
+
 ## 1.0.42 - 4 Desember 2026
 
 Rilis ini menambahkan memori yang bertahan antarpercakapan, jadi agen mengingat preferensi dan keputusan penting di semua sesi.

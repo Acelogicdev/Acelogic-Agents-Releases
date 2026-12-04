@@ -4,6 +4,16 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.43 - 4 December 2026
+
+This release makes memory automatic: the agent saves important things itself, and Settings now only offers an on/off switch and a reset.
+
+### Changed
+
+- Memory is now filled by the agent, not by you. The agent automatically saves lasting preferences, facts, and decisions without being asked, and remembers them across every conversation.
+- Settings, Memory now only has Enable memory and Reset memory. The manual list and add, edit, and delete controls are gone. Reset clears every saved memory.
+- When memory is off, the agent neither reads nor saves memories.
+
 ## 1.0.42 - 4 December 2026
 
 This release adds memory that lasts across conversations, so the agent keeps lasting preferences and decisions between sessions.
