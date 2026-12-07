@@ -4,6 +4,17 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.45 - 7 Desember 2026
+
+Rilis ini membantu model kecil memahami maksud Anda, dalam bahasa apa pun dengan bahasa Indonesia sebagai yang utama.
+
+### Diubah
+
+- Agen kini membaca pesan dari maksudnya, bukan kata persisnya, termasuk bahasa gaul, singkatan, salah ketik, dan campuran bahasa.
+- Persetujuan singkat seperti "ya", "lanjut", "yes", atau "go ahead" menjalankan usulan agen di balasan sebelumnya tanpa bertanya lagi.
+- Permintaan memeriksa atau menjelaskan ("cek", "apakah", "check", "why") dijawab tanpa mengubah file; commit, push, dan rilis hanya dilakukan saat Anda memintanya.
+- Rujukan seperti "itu", "semua", atau "all" dipahami dari percakapan, setiap permintaan dalam satu pesan dikerjakan, dan agen membalas dalam bahasa pesan terakhir Anda.
+
 ## 1.0.44 - 7 Desember 2026
 
 Rilis ini memperbarui skill Acelogic bawaan agar aplikasi web yang dibuat agen selalu punya notifikasi bell dengan progres proses latar secara realtime.

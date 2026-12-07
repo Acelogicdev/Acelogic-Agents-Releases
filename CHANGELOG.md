@@ -4,6 +4,17 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.45 - 7 December 2026
+
+This release helps smaller models understand what you mean, in any language, with Indonesian as the main one.
+
+### Changed
+
+- The agent now reads your message by meaning instead of exact words, including slang, abbreviations, typos, and mixed languages.
+- A short approval such as "ya", "lanjut", "yes", or "go ahead" carries out what the agent proposed in its previous reply, without asking again.
+- Requests to check or explain ("cek", "apakah", "check", "why") are answered without changing files; commits, pushes, and releases happen only when you ask for them.
+- References such as "itu", "semua", or "all" are resolved from the conversation, every request in one message is handled, and the agent replies in the language of your latest message.
+
 ## 1.0.44 - 7 December 2026
 
 This release updates the built-in Acelogic skills so web apps the agent builds always show a notification bell with live progress of background work.
