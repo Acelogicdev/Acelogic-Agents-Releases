@@ -4,6 +4,20 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.44 - 7 December 2026
+
+This release updates the built-in Acelogic skills so web apps the agent builds always show a notification bell with live progress of background work.
+
+### New
+
+- The built-in web and UI/UX skills now require one notification bell per app that lists running and queued work with live progress bars above the notification inbox, plus a clickable toast when a job finishes.
+- New templates for realtime updates (`realtime.tsx`, `activity.tsx`), the bell (`NotificationBell.tsx`), and progress bars (`ProgressBar`, `ProgressCell`); screens refresh from socket.io topics instead of polling.
+- The backend skill adds job progress reporting and the `activity:get` realtime snapshot that feeds the bell.
+
+### Changed
+
+- The built-in `acelogic-conventions` skill is shorter and loads per-platform detail from reference files only when a task needs it.
+
 ## 1.0.43 - 4 December 2026
 
 This release makes memory automatic: the agent saves important things itself, and Settings now only offers an on/off switch and a reset.

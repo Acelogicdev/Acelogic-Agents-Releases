@@ -4,6 +4,20 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.44 - 7 Desember 2026
+
+Rilis ini memperbarui skill Acelogic bawaan agar aplikasi web yang dibuat agen selalu punya notifikasi bell dengan progres proses latar secara realtime.
+
+### Baru
+
+- Skill web dan UI/UX bawaan kini mewajibkan satu notifikasi bell per aplikasi yang menampilkan proses berjalan dan antrean beserta progress bar realtime di atas kotak notifikasi, plus toast yang bisa diklik saat proses selesai.
+- Template baru untuk pembaruan realtime (`realtime.tsx`, `activity.tsx`), bell (`NotificationBell.tsx`), dan progress bar (`ProgressBar`, `ProgressCell`); layar diperbarui lewat topik socket.io, bukan polling.
+- Skill backend menambahkan pelaporan progres job dan snapshot realtime `activity:get` yang mengisi bell.
+
+### Diubah
+
+- Skill bawaan `acelogic-conventions` kini lebih ringkas dan memuat detail per platform dari file referensi hanya saat dibutuhkan.
+
 ## 1.0.43 - 4 Desember 2026
 
 Rilis ini membuat memori bekerja otomatis: agen menyimpan hal penting sendiri, dan Pengaturan kini hanya berisi sakelar aktif/nonaktif serta reset.
