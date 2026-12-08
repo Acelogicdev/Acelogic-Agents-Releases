@@ -4,6 +4,22 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.46 - 8 December 2026
+
+This release keeps local models such as Qwen from thinking for too long, and gathers chat settings in one place with recommended sampling for Qwen models.
+
+### New
+
+- Thinking now has a length limit for local and custom models. When a model's thinking runs past the limit, the app stops it and has the model act right away on the reasoning it already has, so it doesn't start over. The limit follows the effort level you pick (Low ±2K, Medium ±6K, High ±16K, Extra high ±32K tokens; Default ±8K). Choose the "Do not send thinking settings" style for unlimited thinking.
+- A new **Chat** settings page with Top P, Top K, Min P, and Presence penalty, saved per model and sent to custom OpenAI-compatible servers (llama.cpp, LM Studio, Ollama, vLLM). Leave a field empty to use the server's default.
+- Recommended sampling for Qwen models (Qwen 2.x, Qwen 3.x including 3.5–3.8 and Next, Qwen 4, QwQ, Qwopus), matched to whether thinking is on, applied with one click.
+- The agent panel on the right has a button next to the model that opens Chat settings, and a button to apply the recommended sampling for the active model.
+
+### Changed
+
+- Qwen 4 and later models are recognised as thinking models from their name.
+- Temperature, "Show thinking expanded while it streams", and "Auto-compact context" moved to the Chat settings page.
+
 ## 1.0.45 - 7 December 2026
 
 This release helps smaller models understand what you mean, in any language, with Indonesian as the main one.

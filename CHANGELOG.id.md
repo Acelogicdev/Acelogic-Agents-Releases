@@ -4,6 +4,22 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.46 - 8 Desember 2026
+
+Rilis ini mencegah model lokal seperti Qwen berpikir terlalu lama, dan mengumpulkan pengaturan chat di satu tempat dengan rekomendasi sampling untuk model Qwen.
+
+### Baru
+
+- Proses berpikir kini punya batas panjang untuk model lokal dan custom. Bila proses berpikir melewati batas, aplikasi menghentikannya lalu meminta model langsung bertindak berdasarkan pemikiran yang sudah ada, tanpa mengulang dari awal. Batas mengikuti tingkat yang dipilih (Rendah ±2K, Sedang ±6K, Tinggi ±16K, Sangat tinggi ±32K token; Bawaan ±8K). Pilih gaya "Jangan kirim pengaturan thinking" untuk berpikir tanpa batas.
+- Halaman pengaturan **Chat** baru berisi Top P, Top K, Min P, dan Presence penalty, disimpan per model dan dikirim ke server custom OpenAI-compatible (llama.cpp, LM Studio, Ollama, vLLM). Kosongkan kolom untuk memakai bawaan server.
+- Rekomendasi sampling untuk model Qwen (Qwen 2.x, Qwen 3.x termasuk 3.5–3.8 dan Next, Qwen 4, QwQ, Qwopus) yang menyesuaikan status thinking dan bisa diterapkan dengan satu klik.
+- Panel agen di kanan punya tombol di samping model untuk membuka pengaturan Chat, serta tombol untuk menerapkan rekomendasi sampling model aktif.
+
+### Diubah
+
+- Model Qwen 4 ke atas dikenali sebagai model thinking dari namanya.
+- Temperature, "Buka proses berpikir saat streaming", dan "Padatkan konteks otomatis" dipindah ke halaman pengaturan Chat.
+
 ## 1.0.45 - 7 Desember 2026
 
 Rilis ini membantu model kecil memahami maksud Anda, dalam bahasa apa pun dengan bahasa Indonesia sebagai yang utama.
