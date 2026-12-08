@@ -4,6 +4,15 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.49 - 9 Desember 2026
+
+Terjemahan otomatis kini tidak perlu API key.
+
+### Diubah
+
+- Terjemahan otomatis di **Pengaturan → Chat** kini memakai Google Translate langsung, bukan SerpApi, jadi tidak perlu API key SerpApi dan tidak memakai kuota pencarian SerpApi. Kolom API key sudah dihapus; cukup aktifkan sakelarnya.
+- Bila Google sedang membatasi permintaan, prompt dikirim dalam teks aslinya dan status menampilkan alasannya.
+
 ## 1.0.48 - 9 Desember 2026
 
 Rilis ini membuat chat tetap bekerja saat Anda memulai chat baru atau membuka sesi lain.

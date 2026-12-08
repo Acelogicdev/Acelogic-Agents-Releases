@@ -4,6 +4,15 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.49 - 9 December 2026
+
+Auto translate no longer needs an API key.
+
+### Changed
+
+- Auto translate in **Settings → Chat** now uses Google Translate directly instead of SerpApi, so you don't need a SerpApi API key and translations don't use SerpApi searches. The API key field has been removed; just turn the switch on.
+- If Google temporarily limits requests, your prompt is sent in its original text and the status bar says why.
+
 ## 1.0.48 - 9 December 2026
 
 This release lets a chat keep working when you start a new chat or open another session.
