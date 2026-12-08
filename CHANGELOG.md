@@ -4,6 +4,15 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.48 - 9 December 2026
+
+This release lets a chat keep working when you start a new chat or open another session.
+
+### Fixed
+
+- Clicking **New chat** or opening another session while the agent is working no longer stops that work. The running chat moves to the background and keeps going until it finishes. Its session shows a pulsing dot in the session list, the result is saved to that session automatically, and opening the session again shows its live progress, including a question the agent is waiting on.
+- You can work in a new chat while another chat keeps running in the background. Deleting a session that is still running stops its work.
+
 ## 1.0.47 - 9 December 2026
 
 This release can translate your prompts to English before they reach the model, since many models follow instructions better in English.

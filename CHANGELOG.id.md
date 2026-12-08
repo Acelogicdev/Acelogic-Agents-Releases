@@ -4,6 +4,15 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.48 - 9 Desember 2026
+
+Rilis ini membuat chat tetap bekerja saat Anda memulai chat baru atau membuka sesi lain.
+
+### Diperbaiki
+
+- Menekan **Chat baru** atau membuka sesi lain saat agen masih bekerja tidak lagi menghentikan pekerjaan itu. Chat yang sedang berjalan pindah ke latar belakang dan tetap berjalan sampai selesai. Sesinya ditandai titik berdenyut di daftar sesi, hasilnya disimpan otomatis ke sesi tersebut, dan membuka sesinya lagi menampilkan kembali progres live-nya, termasuk pertanyaan agen yang menunggu jawaban.
+- Anda bisa bekerja di chat baru sementara chat lain tetap berjalan di latar belakang. Menghapus sesi yang masih berjalan menghentikan pekerjaannya.
+
 ## 1.0.47 - 9 Desember 2026
 
 Rilis ini bisa menerjemahkan prompt Anda ke bahasa Inggris sebelum dikirim ke model, karena banyak model lebih patuh pada instruksi berbahasa Inggris.
