@@ -4,6 +4,16 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.47 - 9 December 2026
+
+This release can translate your prompts to English before they reach the model, since many models follow instructions better in English.
+
+### New
+
+- Auto translate in **Settings → Chat**. When the "Translate prompts to English automatically" switch is on, each prompt you type is translated to English with Google Translate through SerpApi, and the model is asked to reply in your language. Your chat keeps the original text and shows a "Translated" mark; hover it to see the English text that was sent.
+- Code blocks are not translated, prompts already in English are sent as they are, and live voice mode is not translated. If translation fails, the original text is sent.
+- Fill in your SerpApi API key in the same settings group; there is a button that opens the SerpApi dashboard. Each translation uses searches from your SerpApi plan.
+
 ## 1.0.46 - 8 December 2026
 
 This release keeps local models such as Qwen from thinking for too long, and gathers chat settings in one place with recommended sampling for Qwen models.
