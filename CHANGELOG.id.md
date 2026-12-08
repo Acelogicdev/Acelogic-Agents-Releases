@@ -4,6 +4,20 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.50 - 9 Desember 2026
+
+Rilis ini memungkinkan Anda mengendalikan agen di PC dari bot Telegram.
+
+### Baru
+
+- **Remote Telegram** di **Pengaturan → Remote Telegram**: buat bot lewat @BotFather, tempel token-nya, lalu hubungkan akun Telegram Anda dengan kode sekali pakai (`/pair <kode>`). Satu desktop hanya bisa dikendalikan satu akun Telegram; pesan dari akun lain diabaikan. Aplikasi harus tetap berjalan di PC.
+- Kirim pesan biasa untuk memberi tugas ke agen. Pesan masuk ke chat desktop yang aktif, progresnya diperbarui live di Telegram (status, langkah tool, dan teks yang sedang ditulis), dan jawaban akhir dikirim sebagai pesan baru. Giliran yang dimulai dari desktop juga tampil di Telegram.
+- Perintah: `/status`, `/new`, `/stop`, `/sessions` (lanjutkan sesi tersimpan), `/history` (riwayat panjang dikirim sebagai file `.md`), `/model [nama]`, `/workspace`, `/mode`, dan `/help`.
+- Pertanyaan agen dan izin workspace muncul sebagai tombol di Telegram. Jawaban pertama, dari Telegram atau desktop, yang dipakai.
+- Foto dan file yang dikirim ke bot menjadi lampiran (maksimal 20 MB per file, 8 per prompt). File dan gambar yang dibuat agen dikirim balik setelah giliran selesai.
+- Permintaan dari Telegram berjalan hanya-baca secara bawaan. Akses penuh harus diizinkan dulu di pengaturan lalu dipilih lewat `/mode`. Kontrol perangkat selalu mati untuk permintaan dari Telegram.
+- Token bot disimpan terenkripsi di perangkat, dan setiap aksi dari Telegram dicatat di log audit yang bisa dibuka dari pengaturan.
+
 ## 1.0.49 - 9 Desember 2026
 
 Terjemahan otomatis kini tidak perlu API key.

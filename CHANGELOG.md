@@ -4,6 +4,20 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.50 - 9 December 2026
+
+This release lets you control the agent on your PC from a Telegram bot.
+
+### New
+
+- **Telegram remote** in **Settings → Telegram remote**: create a bot with @BotFather, paste its token, then connect your Telegram account with a one-time code (`/pair <code>`). One desktop can be controlled by one Telegram account; messages from anyone else are ignored. The app must stay running on your PC.
+- Send a plain message to give the agent a task. It goes into the active desktop chat, progress updates live in Telegram (status, tool steps, and the text being written), and the final answer arrives as a new message. Turns started on the desktop show up in Telegram too.
+- Commands: `/status`, `/new`, `/stop`, `/sessions` (continue a saved session), `/history` (long histories arrive as a `.md` file), `/model [name]`, `/workspace`, `/mode`, and `/help`.
+- Agent questions and workspace permission prompts appear as buttons in Telegram. The first answer, from Telegram or the desktop, is used.
+- Photos and files you send to the bot become attachments (up to 20 MB each, 8 per prompt). Files and images the agent creates are sent back when the turn finishes.
+- Requests from Telegram are read-only by default. Full access must be allowed in settings first and then chosen with `/mode`. Device control is always off for requests from Telegram.
+- The bot token is stored encrypted on your device, and every action from Telegram is recorded in an audit log you can open from settings.
+
 ## 1.0.49 - 9 December 2026
 
 Auto translate no longer needs an API key.
