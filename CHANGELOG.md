@@ -4,6 +4,20 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.51 - 11 December 2026
+
+This release makes added folders trusted automatically, and makes the Telegram remote much more reliable.
+
+### Changed
+
+- Added workspace folders are now trusted automatically: the "Do you trust the authors of the files in this folder?" dialog is gone, and project hooks, MCP servers, instructions, and runtime settings load right away. A new "Trust workspace folders automatically" switch (on by default) is in **Settings → MCP servers** if you want to confirm each folder manually; folders you previously declined stay in Restricted Mode until you press **Trust folder**.
+- Telegram messages are formatted now: bold text, lists, inline code, and code blocks render properly instead of showing raw `**` and backticks. If a message contains characters Telegram can't format, it is resent as clean text, so nothing gets lost. Long answers that split across messages no longer cut a code block in half.
+
+### Fixed
+
+- The agent no longer confuses this app with OpenCode or reads configuration from a separate OpenCode installation on your computer (its global config, instructions, skills, and plugins are fully isolated now).
+- Agent questions always reach Telegram again. Previously, rejecting or cancelling one question could block every later question from ever appearing, on desktop and in Telegram. New prompts are also held while a question is waiting for your answer, so answers can't get mixed up.
+
 ## 1.0.50 - 9 December 2026
 
 This release lets you control the agent on your PC from a Telegram bot.

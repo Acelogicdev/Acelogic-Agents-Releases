@@ -4,6 +4,20 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.51 - 11 Desember 2026
+
+Rilis ini membuat folder yang ditambahkan langsung dipercaya, dan remote Telegram jauh lebih andal.
+
+### Diubah
+
+- Folder workspace yang ditambahkan kini otomatis dipercaya: dialog "Apakah Anda memercayai pembuat file di folder ini?" hilang, dan hook proyek, server MCP, instruksi, serta pengaturan runtime langsung dimuat. Sakelar baru "Percayai folder workspace otomatis" (aktif secara bawaan) tersedia di **Pengaturan → Server MCP** bila Anda ingin mengonfirmasi tiap folder secara manual; folder yang pernah Anda tolak tetap di Mode Terbatas sampai tombol **Percayai folder** ditekan.
+- Pesan di Telegram kini berformat: teks tebal, daftar, kode sebaris, dan blok kode tampil rapi, bukan tanda `**` dan backtick mentah. Bila pesan memuat karakter yang tidak bisa diformat Telegram, pesan dikirim ulang sebagai teks bersih, jadi tidak ada yang hilang. Jawaban panjang yang dipecah juga tidak lagi memotong blok kode di tengah.
+
+### Diperbaiki
+
+- Agen tidak lagi tertukar dengan OpenCode atau membaca konfigurasi dari instalasi OpenCode terpisah di komputer Anda (konfigurasi global, instruksi, skill, dan plugin kini terisolasi penuh).
+- Pertanyaan agen selalu kembali muncul di Telegram. Sebelumnya, menolak atau membatalkan satu pertanyaan bisa membuat semua pertanyaan berikutnya tidak pernah tampil, baik di desktop maupun Telegram. Prompt baru juga ditahan selama ada pertanyaan yang menunggu jawaban, supaya jawaban tidak tertukar.
+
 ## 1.0.50 - 9 Desember 2026
 
 Rilis ini memungkinkan Anda mengendalikan agen di PC dari bot Telegram.
