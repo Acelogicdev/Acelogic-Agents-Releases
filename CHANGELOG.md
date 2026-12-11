@@ -4,6 +4,13 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.52 - 11 December 2026
+This release refreshes the app's visual identity and simplifies the built-in skills.
+### Changed
+- Built-in skills now have a single entry point for web dashboard development: `acelogic-dashboard` is merged into `acelogic-web-uiux` ("Acelogic Web Dashboard & UI/UX") with two visual generations, including a token-based variant with dark mode and an SVG chart kit.
+- The app icon, header logo, and favicon now use the original full-color logo on a white tile (the app icon used to be monochrome).
+### Fixed
+- The header logo no longer turns reddish-yellow in dark mode.
 ## 1.0.51 - 11 December 2026
 
 This release makes added folders trusted automatically, and makes the Telegram remote much more reliable.

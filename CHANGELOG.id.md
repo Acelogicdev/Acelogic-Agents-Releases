@@ -4,6 +4,13 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.52 - 11 Desember 2026
+Rilis ini memperbarui identitas visual aplikasi dan menyederhanakan skill bawaan.
+### Diubah
+- Skill bawaan kini satu pintu untuk pengembangan dashboard web: `acelogic-dashboard` digabung ke `acelogic-web-uiux` ("Acelogic Web Dashboard & UI/UX") dengan dua generasi tampilan, termasuk varian token dengan dark mode dan kit grafik SVG.
+- Ikon aplikasi, logo di header, dan favicon kini memakai logo berwarna asli di atas tile putih (sebelumnya ikon aplikasi hitam-putih).
+### Diperbaiki
+- Logo di header tidak lagi berubah warna menjadi kemerahan kekuningan saat mode gelap.
 ## 1.0.51 - 11 Desember 2026
 
 Rilis ini membuat folder yang ditambahkan langsung dipercaya, dan remote Telegram jauh lebih andal.
