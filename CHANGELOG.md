@@ -4,6 +4,32 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.53 - 13 December 2026
+
+This release lets you use every agent feature from Telegram, exchange images with your PC, and see right away whether a provider connection works.
+
+### Added
+
+- Telegram `/features`: in full access mode, turn any agent feature on or off with buttons (tools, web, MCP, memory, image generation, device control, thinking, auto-compact, prompt translation, token saving, context compression), or turn everything on at once. The switches are shared with the desktop app.
+- Telegram `/compact` summarizes the conversation to save tokens, and `/status` now shows how much context is in use.
+- Ask the agent to send an image or file from your PC to Telegram (up to 50 MB). In read-only mode only files inside the workspace can be sent. With full access and device control on, it can also send a screenshot.
+- Reply to an earlier photo or file in Telegram to ask about it or have it edited. The bot tells you when the active model cannot see images.
+- ComfyUI is found automatically in common folders, and **Settings → Image generation** has a **Browse…** button to pick its folder.
+
+### Changed
+
+- Device control now works for Telegram requests, but only when you allow full access, pick it with `/mode`, and turn the device control switch on. Read-only requests never use it.
+
+### Removed
+
+- The embedding feature, including **Settings → Embedding** and the `semantic_search` tool. Its saved settings, API key, and index are deleted the next time the app starts.
+
+### Fixed
+
+- **Settings → Connection** now shows whether connecting to a provider succeeded or why it failed, and stops waiting after 15 seconds instead of loading forever.
+- The message box and workspace sidebar no longer lock up after switching provider or model, and the folder dialog no longer opens behind the app window.
+- Telegram messages are formatted cleanly, without raw `**`, `***`, `##`, or backticks. Wide tables become lists that are readable on a phone.
+
 ## 1.0.52 - 11 December 2026
 This release refreshes the app's visual identity and simplifies the built-in skills.
 ### Changed

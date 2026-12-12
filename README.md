@@ -29,7 +29,7 @@ Repositori ini hanya berisi installer resmi dan catatan rilis. Kode sumber aplik
 | 🎙️ **Suara, layar, dan kamera** | Dikte, live voice tanpa tangan, dan agent yang bisa melihat layar atau kamera Anda. |
 | 📄 **Dokumen dan gambar** | Membaca PDF/Word/Excel, membuat PDF/DOCX/XLSX/CSV/HTML, dan membuat gambar dengan ComfyUI lokal. |
 | 💸 **Hemat token** | Output perintah dipadatkan RTK (60–90% lebih hemat), prompt awal kecil, dan konteks dipadatkan otomatis. |
-| 🧠 **Ingat dan belajar** | Memori lintas sesi, 52 skill bawaan, pencarian kode semantik, dan server MCP. |
+| 🧠 **Ingat dan belajar** | Memori lintas sesi, 51 skill bawaan dan server MCP. |
 | 🔒 **Aman secara bawaan** | Mode Read-only / Full akses, trust workspace seperti VS Code, dan log audit untuk remote. |
 
 ## Unduh
@@ -99,10 +99,9 @@ Aplikasi memperbarui dirinya sendiri: mengecek halaman Releases 10 detik setelah
 - **Headroom** (opsional) memadatkan prompt sebelum sampai ke model OpenAI-compatible.
 - Prompt awal kecil: sapaan sederhana sekitar 6 ribu token. Skill dan server MCP hanya dikirim saat dibutuhkan.
 
-### 🧠 Skill, pencarian semantik, dan MCP
+### 🧠 Skill dan MCP
 
-- **52 skill bawaan** yang dimuat otomatis saat relevan: perencanaan, fitur fullstack, debugging, review kode, keamanan, migrasi database, test (termasuk TDD), Git, rilis, desain UI, tipografi, laporan, dan konvensi platform Acelogic (backend, dashboard, web, Flutter). Tambahkan skill Anda sendiri kapan saja.
-- **Embedding** (default Jina `jina-embeddings-v3`) memilih skill paling relevan per pesan dan memberi agent tool `semantic_search` untuk mencari kode berdasarkan makna.
+- **51 skill bawaan** yang dimuat otomatis saat relevan: perencanaan, fitur fullstack, debugging, review kode, keamanan, migrasi database, test (termasuk TDD), Git, rilis, desain UI, tipografi, laporan, dan konvensi platform Acelogic (backend, dashboard, web, Flutter). Tambahkan skill Anda sendiri kapan saja.
 - **Server MCP** lewat stdio, HTTP, atau SSE. Impor sekali klik dari Claude Code, Claude Desktop, Cursor, atau Windsurf, atau dari file JSON (format Claude, Cursor, Windsurf, VS Code, Gemini CLI, dan OpenCode dikenali). `.mcp.json` per proyek ikut dibaca.
 - Dukungan knowledge graph kode (codebase-memory MCP) untuk pertanyaan arsitektur, rantai pemanggilan, dan dampak perubahan.
 
@@ -110,9 +109,9 @@ Aplikasi memperbarui dirinya sendiri: mengecek halaman Releases 10 detik setelah
 
 - Hubungkan bot Telegram buatan Anda dengan kode sekali pakai; satu desktop hanya bisa dikendalikan satu akun.
 - Kirim pesan untuk memberi tugas, pantau progres live (status, langkah tool, teks yang sedang ditulis), dan terima jawaban akhir di HP.
-- Perintah `/status`, `/new`, `/stop`, `/sessions`, `/history`, `/model`, `/workspace`, `/mode`, dan `/help`.
-- Pertanyaan agent dan izin workspace muncul sebagai tombol. Foto dan file yang Anda kirim menjadi lampiran, dan file atau gambar buatan agent dikirim balik.
-- Hanya-baca secara bawaan; akses penuh harus diizinkan dulu di desktop. Kontrol perangkat selalu mati dari Telegram. Token bot disimpan terenkripsi dan setiap aksi tercatat di log audit.
+- Perintah `/status`, `/new`, `/stop`, `/compact`, `/sessions`, `/history`, `/model`, `/workspace`, `/mode`, `/features`, dan `/help`.
+- Pertanyaan agent dan izin workspace muncul sebagai tombol. Foto dan file yang Anda kirim menjadi lampiran, dan file atau gambar buatan agent dikirim balik. Minta juga gambar atau file yang sudah ada di PC.
+- Hanya-baca secara bawaan; akses penuh harus diizinkan dulu di desktop. Dalam akses penuh, `/features` mengatur semua fitur agent termasuk kontrol perangkat; permintaan hanya-baca tidak pernah memakainya. Token bot disimpan terenkripsi dan setiap aksi tercatat di log audit.
 
 ### 🎙️ Suara, layar, dan kamera
 
@@ -173,7 +172,6 @@ Model tanpa kemampuan tool calling dinonaktifkan karena aplikasi berjalan dalam 
 - **Mode izin.** Read-only memblokir penulisan file, perintah shell, server MCP buatan pengguna, dan semua aksi perangkat. Full akses menjalankan semuanya tanpa konfirmasi.
 - **Kontrol perangkat** hanya aktif saat tombol kursor di toolbar dinyalakan dan mode Full akses dipilih. Jendela yang berjalan sebagai Administrator tidak bisa dikendalikan. Mouse, keyboard, dan jendela saat ini hanya didukung di Windows.
 - **Kamera dan layar** hanya dikirim ke provider model yang Anda pakai, dan hanya saat tombolnya aktif.
-- **Embedding** mengirim potongan kode workspace ke provider embedding. Aktifkan hanya untuk proyek yang boleh dikirim ke layanan tersebut.
 - **Impor MCP** dari file menjalankan perintah server lokal (stdio) di dalamnya. Impor hanya file yang Anda percaya.
 - **Remote Telegram** membutuhkan aplikasi tetap berjalan di PC.
 - **Suara pembaca** memakai suara bawaan sistem operasi. Untuk menambah suara di Windows, buka Settings → Time & language → Speech, lalu buka ulang aplikasi.
@@ -197,8 +195,8 @@ Model tanpa kemampuan tool calling dinonaktifkan karena aplikasi berjalan dalam 
 - **Documents and images.** Read PDF, DOCX, and XLSX up to 50 MB; create PDF, DOCX, XLSX with formulas, CSV, HTML, Markdown, JSON, XML, and SVG; attach up to 8 files; generate and edit images on your own GPU with a local ComfyUI that the app starts and stops for you.
 - **Any model.** OpenAI-compatible servers with custom headers, an OpenAI API key, or a ChatGPT account, all in one model list; per-model thinking effort and format, a thinking limit for local models, per-model sampling with Qwen presets, recovery of tool calls that local models write as text, clear provider errors, automatic retries, and web search and fetch.
 - **Token saving.** RTK compresses shell output by 60–90% and ships with the installer; optional Headroom prompt compression; a small starting prompt with skills and MCP servers sent only when needed.
-- **Skills and MCP.** 52 built-in skills, your own skills, embedding-based skill routing and `semantic_search`, and MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, and Windsurf or from JSON files.
-- **Telegram remote.** Pair your own bot, send tasks from your phone, watch live progress, answer agent questions with buttons, and send or receive files. Read-only by default, device control always off, encrypted token, and an audit log.
+- **Skills and MCP.** 51 built-in skills, your own skills, and MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, and Windsurf or from JSON files.
+- **Telegram remote.** Pair your own bot, send tasks from your phone, watch live progress, answer agent questions with buttons, and send or receive files. Read-only by default; with full access you can switch every agent feature, including device control, from the chat. Encrypted token and an audit log.
 - **Voice, screen, and camera.** Dictation, full-screen hands-free live voice you can interrupt, on-device Whisper or Cloudflare Workers AI transcription, selectable reader voices, and screen and camera sharing with vision models.
 - **Device control on Windows.** Screenshots, clicks, typing, shortcuts, apps, windows, media, clipboard, and PowerShell across every monitor, only with the toggle on and Full access chosen.
 - **Comfort.** Ten themes plus Follow system, nine accent colors or your own, Indonesian and English UI, one-click code copy, and automatic cache cleanup.

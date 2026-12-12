@@ -4,6 +4,32 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.53 - 13 Desember 2026
+
+Rilis ini membuat semua fitur agen bisa dipakai dari Telegram, gambar bisa dikirim dua arah dengan PC Anda, dan hasil koneksi provider langsung terlihat.
+
+### Ditambahkan
+
+- Perintah Telegram `/features`: dalam mode akses penuh, nyalakan atau matikan fitur agen lewat tombol (alat, web, MCP, memori, generate gambar, kontrol perangkat, thinking, ringkas konteks otomatis, terjemahan prompt, penghemat token, kompresi konteks), atau nyalakan semuanya sekaligus. Sakelarnya sama dengan di aplikasi desktop.
+- Perintah Telegram `/compact` meringkas percakapan supaya hemat token, dan `/status` kini menampilkan pemakaian konteks.
+- Minta agen mengirim gambar atau file dari PC ke Telegram (maksimal 50 MB). Dalam mode hanya-baca, hanya file di dalam workspace yang bisa dikirim. Dengan akses penuh dan kontrol perangkat menyala, agen juga bisa mengirim tangkapan layar.
+- Balas foto atau file lama di Telegram untuk menanyakannya atau memintanya diedit. Bot memberi tahu bila model aktif tidak bisa melihat gambar.
+- ComfyUI ditemukan otomatis di folder umum, dan **Pengaturan → Generate gambar** punya tombol **Jelajahi…** untuk memilih foldernya.
+
+### Diubah
+
+- Kontrol perangkat kini bisa dipakai untuk permintaan dari Telegram, tetapi hanya bila Anda mengizinkan akses penuh, memilihnya lewat `/mode`, dan menyalakan sakelar kontrol perangkat. Permintaan hanya-baca tidak pernah memakainya.
+
+### Dihapus
+
+- Fitur embedding, termasuk **Pengaturan → Embedding** dan tool `semantic_search`. Pengaturan, API key, dan indeks yang tersimpan dihapus saat aplikasi dibuka berikutnya.
+
+### Diperbaiki
+
+- **Pengaturan → Koneksi** kini menampilkan apakah koneksi provider berhasil atau penyebab gagalnya, dan berhenti menunggu setelah 15 detik, bukan memuat terus.
+- Kolom pesan dan sidebar workspace tidak lagi terkunci setelah berganti provider atau model, dan dialog pilih folder tidak lagi terbuka di belakang jendela aplikasi.
+- Pesan Telegram tampil rapi tanpa simbol mentah `**`, `***`, `##`, atau backtick. Tabel lebar diubah menjadi daftar supaya terbaca di ponsel.
+
 ## 1.0.52 - 11 Desember 2026
 Rilis ini memperbarui identitas visual aplikasi dan menyederhanakan skill bawaan.
 ### Diubah
