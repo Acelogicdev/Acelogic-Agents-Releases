@@ -4,6 +4,15 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.54 - 13 December 2026
+
+This release fixes the app freezing ("Not Responding") while the agent works.
+
+### Fixed
+
+- The app no longer freezes for several seconds at a time when the agent works in a folder with many new files, for example after `npm install` in a project without a `.gitignore`.
+- Installing dependencies or running a build that changes thousands of files no longer slows down the app window.
+
 ## 1.0.53 - 13 December 2026
 
 This release lets you use every agent feature from Telegram, exchange images with your PC, and see right away whether a provider connection works.

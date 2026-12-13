@@ -4,6 +4,15 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.54 - 13 Desember 2026
+
+Rilis ini memperbaiki aplikasi yang macet ("Not Responding") saat agen bekerja.
+
+### Diperbaiki
+
+- Aplikasi tidak lagi macet beberapa detik berulang kali saat agen bekerja di folder dengan banyak file baru, misalnya setelah `npm install` di proyek tanpa `.gitignore`.
+- Instalasi dependensi atau build yang mengubah ribuan file tidak lagi memperlambat jendela aplikasi.
+
 ## 1.0.53 - 13 Desember 2026
 
 Rilis ini membuat semua fitur agen bisa dipakai dari Telegram, gambar bisa dikirim dua arah dengan PC Anda, dan hasil koneksi provider langsung terlihat.
