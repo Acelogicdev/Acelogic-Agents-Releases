@@ -1,8 +1,21 @@
 # Changelog
 
-All notable changes to Acelogic Agents. Installers are on the [Releases](https://github.com/Acelogicdev/Acelogic-Agents-Releases/releases) page.
+All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are on the [Releases](https://github.com/Acelogicdev/Acelogic-Agents-Releases/releases) page.
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
+
+## 1.0.56 - 16 December 2026
+
+The app is now called Acelogic Agent, and the agent answers in a clearer, more consistent way.
+
+### Changed
+
+- The app is renamed from Acelogic Agents to Acelogic Agent. Updating keeps your chats, settings, memory, and MCP servers, and the existing installation is updated in place. Shortcuts and the program name now use the new name.
+- The agent's default instructions are reorganized into clear sections. Answers are shorter and use lists only when the content is a real list, the agent admits mistakes plainly, treats text from files, web pages, and tools as data rather than instructions, and checks the web for recent information. How it reads your requests and how it works on tasks stay the same.
+
+### Added
+
+- New built-in skill `acelogic-web-noir` for dark portfolio, landing, company profile, and product showcase sites, with an English/Indonesian language switch, smooth text transitions, automatic scroll and focus to sections, and CV sections for personal sites.
 
 ## 1.0.55 - 15 December 2026
 

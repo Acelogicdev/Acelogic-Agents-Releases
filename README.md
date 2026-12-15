@@ -1,7 +1,7 @@
-# Acelogic Agents
+# Acelogic Agent
 
 <p align="center">
-  <img src="screenshots/chat.png" alt="Acelogic Agents: kolom chat, pemilih model, dan panel status agent" width="900">
+  <img src="screenshots/chat.png" alt="Acelogic Agent: kolom chat, pemilih model, dan panel status agent" width="900">
 </p>
 
 <p align="center">
@@ -144,7 +144,7 @@ Aplikasi memperbarui dirinya sendiri: mengecek halaman Releases 10 detik setelah
 
 ## Instalasi
 
-**Windows:** jalankan `Setup.exe`, pilih folder instalasi, lalu buka Acelogic Agents dari Start Menu atau shortcut desktop.
+**Windows:** jalankan `Setup.exe`, pilih folder instalasi, lalu buka Acelogic Agent dari Start Menu atau shortcut desktop.
 
 **Linux (AppImage)**
 
@@ -182,7 +182,7 @@ Model tanpa kemampuan tool calling dinonaktifkan karena aplikasi berjalan dalam 
 
 ## English
 
-**Acelogic Agents is a desktop coding agent that works inside your project folder.** It reads code, edits files, runs commands, checks its own work, and reports back when it is done, with models from LM Studio, llama.cpp, Ollama, vLLM, the OpenAI API, or a ChatGPT Plus/Pro account. This repository only hosts the official installers and release notes; see the [changelog](CHANGELOG.md) for what is new in each version.
+**Acelogic Agent is a desktop coding agent that works inside your project folder.** It reads code, edits files, runs commands, checks its own work, and reports back when it is done, with models from LM Studio, llama.cpp, Ollama, vLLM, the OpenAI API, or a ChatGPT Plus/Pro account. This repository only hosts the official installers and release notes; see the [changelog](CHANGELOG.md) for what is new in each version.
 
 **[⬇ Download the latest version](https://github.com/Acelogicdev/Acelogic-Agents-Releases/releases/latest)** for Windows 10/11 (x64) or Linux (AppImage, deb). The app updates itself.
 

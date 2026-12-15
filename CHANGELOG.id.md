@@ -1,8 +1,21 @@
 # Catatan Perubahan
 
-Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Releases](https://github.com/Acelogicdev/Acelogic-Agents-Releases/releases).
+Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installer tersedia di halaman [Releases](https://github.com/Acelogicdev/Acelogic-Agents-Releases/releases).
 
 English: [CHANGELOG.md](CHANGELOG.md)
+
+## 1.0.56 - 16 Desember 2026
+
+Aplikasi kini bernama Acelogic Agent, dan agen menjawab dengan lebih jelas dan konsisten.
+
+### Diubah
+
+- Nama aplikasi berubah dari Acelogic Agents menjadi Acelogic Agent. Pembaruan tetap menyimpan chat, pengaturan, memori, dan server MCP Anda, dan instalasi yang ada diperbarui di tempat. Shortcut dan nama program kini memakai nama baru.
+- Instruksi bawaan agen kini disusun per bagian yang jelas. Jawaban lebih ringkas dan hanya memakai list bila isinya memang daftar, agen mengakui kesalahan dengan lugas, menganggap teks dari file, halaman web, dan alat sebagai data dan bukan perintah, serta memeriksa web untuk informasi terbaru. Cara agen membaca permintaan dan mengerjakan tugas tetap sama.
+
+### Ditambahkan
+
+- Skill bawaan baru `acelogic-web-noir` untuk situs portofolio, landing page, company profile, dan showcase produk bergaya gelap, lengkap dengan pilihan bahasa Inggris/Indonesia, transisi teks yang halus, scroll dan fokus otomatis ke section, serta section CV untuk situs pribadi.
 
 ## 1.0.55 - 15 Desember 2026
 
