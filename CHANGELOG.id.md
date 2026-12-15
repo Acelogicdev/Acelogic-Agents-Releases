@@ -4,6 +4,16 @@ Semua perubahan penting di Acelogic Agents. Installer tersedia di halaman [Relea
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.55 - 15 Desember 2026
+
+Rilis ini membuat agen mengikuti skill bawaan yang tepat untuk setiap tugas.
+
+### Diubah
+
+- Sebelum mulai bekerja, agen memeriksa skill bawaan dan mengikuti skill yang sesuai dengan tugasnya.
+- Untuk pekerjaan backend, web, dan Flutter, agen memakai skill Acelogic bawaan sebagai satu-satunya acuan dan tidak lagi mencari proyek contoh atau repositori lain.
+- Template skill Acelogic bawaan kini memakai nama contoh yang netral.
+
 ## 1.0.54 - 13 Desember 2026
 
 Rilis ini memperbaiki aplikasi yang macet ("Not Responding") saat agen bekerja.

@@ -4,6 +4,16 @@ All notable changes to Acelogic Agents. Installers are on the [Releases](https:/
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.55 - 15 December 2026
+
+This release makes the agent follow the right built-in skill for each task.
+
+### Changed
+
+- Before starting work, the agent checks the built-in skills and follows the ones that fit the task.
+- For backend, web, and Flutter work, the agent uses the built-in Acelogic skills as its only reference and no longer looks for example projects or other repositories.
+- The built-in Acelogic skill templates now use neutral example names.
+
 ## 1.0.54 - 13 December 2026
 
 This release fixes the app freezing ("Not Responding") while the agent works.
