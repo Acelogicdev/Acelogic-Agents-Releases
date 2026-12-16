@@ -4,6 +4,14 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.57 - 17 Desember 2026
+
+Skill Acelogic bawaan kini menetapkan letak test untuk web frontend.
+
+### Diubah
+
+- Untuk aplikasi web React/Vite, agen kini menaruh test di folder `tests/` di root proyek, terpisah dari kode sumber di `src/`, sama seperti backend. Agen memakai Vitest dan menambahkan script `test` yang sesuai.
+
 ## 1.0.56 - 16 Desember 2026
 
 Aplikasi kini bernama Acelogic Agent, dan agen menjawab dengan lebih jelas dan konsisten.

@@ -4,6 +4,14 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.57 - 17 December 2026
+
+The built-in Acelogic skills now say where web frontend tests go.
+
+### Changed
+
+- For React/Vite web apps, the agent now puts tests in a `tests/` folder at the project root, separate from the source code in `src/`, the same way as backends. It uses Vitest and adds the matching `test` script.
+
 ## 1.0.56 - 16 December 2026
 
 The app is now called Acelogic Agent, and the agent answers in a clearer, more consistent way.
