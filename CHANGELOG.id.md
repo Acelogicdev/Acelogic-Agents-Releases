@@ -4,6 +4,15 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.58 - 18 Desember 2026
+
+Subagent kini bisa dinyalakan, dan jumlah request yang berjalan bersamaan bisa dibatasi, berguna untuk server AI lokal.
+
+### Ditambahkan
+
+- Sakelar **Izinkan subagent** di Pengaturan → Chat. Bila dinyalakan, agen boleh menyerahkan pencarian besar atau tugas sampingan ke subagent yang bekerja di konteksnya sendiri, sehingga chat utama tetap ringkas. Subagent memakai model, mode izin, dan pengaturan web yang sama, tidak bisa membuat subagent lagi, dan tidak bisa mengajukan pertanyaan ke Anda. Bawaannya mati.
+- **Request paralel maksimal** di Pengaturan → Chat (1, 2, 3, 4, atau tanpa batas; bawaan 2). Request selebihnya menunggu giliran, sehingga server lokal tidak pernah menerima lebih banyak request bersamaan daripada slot paralelnya (misalnya llama.cpp `--parallel 2`). Hanya berlaku untuk provider custom.
+
 ## 1.0.57 - 17 Desember 2026
 
 Skill Acelogic bawaan kini menetapkan letak test untuk web frontend.

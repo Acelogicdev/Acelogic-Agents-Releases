@@ -4,6 +4,15 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.0.58 - 18 December 2026
+
+Subagents can now be turned on, and you can limit how many requests run at once, which helps with local AI servers.
+
+### Added
+
+- **Allow subagents** switch in Settings → Chat. When on, the agent can hand large searches or side tasks to a subagent that works in its own context, so the main chat stays lean. Subagents use the same model, permission mode, and web setting, cannot start further subagents, and cannot ask you questions. Off by default.
+- **Max parallel requests** in Settings → Chat (1, 2, 3, 4, or no limit; default 2). Requests beyond the limit wait their turn, so a local server never gets more requests at once than it has parallel slots (for example llama.cpp `--parallel 2`). Applies to custom providers only.
+
 ## 1.0.57 - 17 December 2026
 
 The built-in Acelogic skills now say where web frontend tests go.
