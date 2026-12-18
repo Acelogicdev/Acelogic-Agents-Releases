@@ -4,6 +4,28 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.1.0 - 18 December 2026
+
+The agent now runs on a new engine (Claude Agent SDK): the same model answers faster and handles tools more reliably — and image attachments, native memory, and native skills arrive.
+
+### Added
+
+- **Image attachments reach the model.** Attach a screenshot or photo and the agent can see and describe it (vision models).
+- **Subagent work stays under its card.** Steps taken by a subagent (reading, searching, editing) appear indented under the **Subagent** card, and the subagent's internal narration no longer mixes into the main answer.
+- **Native memory and skills.** The agent uses Claude Code memory (`CLAUDE.md`) and the skills in `~/.claude` and the project's `.claude` folder, exactly like the Claude Code CLI and VSCode extension.
+
+### Changed
+
+- **New agent engine.** Faster, more reliable tool use with the same model, native prompt caching, native automatic context compaction, and MCP tool schemas that load only when needed — the starting context is much smaller.
+- **One provider type: an Anthropic-compatible endpoint** (base URL + token + custom headers), for example a Strata gateway. Models are still listed from `/v1/models`.
+- The **Allow subagents** switch and **Read-only** mode now reliably block the new engine's subagent tools and PowerShell, and turning tools off blocks every built-in tool.
+
+### Removed
+
+- **OpenAI and ChatGPT providers.** Point Settings → Connection at an Anthropic-compatible endpoint instead.
+- **The Skills page and the built-in skill catalog.** Skills now come from your Claude Code setup: `~/.claude/skills` and the project's `.claude/skills`.
+- **Cross-session memory, RTK, and Headroom.** Memory is native now; token economy is handled by the engine (prompt caching, deferred MCP schemas, automatic compaction).
+
 ## 1.0.59 - 18 December 2026
 
 You can now follow what a subagent is doing while it works.

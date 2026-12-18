@@ -4,6 +4,28 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.1.0 - 18 Desember 2026
+
+Agen kini berjalan di mesin baru (Claude Agent SDK): model yang sama menjawab lebih cepat dan lebih andal memakai tool — plus lampiran gambar, memori native, dan skill native.
+
+### Ditambahkan
+
+- **Lampiran gambar sampai ke model.** Lampirkan screenshot atau foto, agent bisa melihat dan menjelaskannya (model vision).
+- **Pekerjaan subagent tetap di bawah kartunya.** Langkah subagent (membaca, mencari, mengedit) tampil menjorok di bawah kartu **Subagent**, dan narasi internal subagent tidak lagi bercampur ke jawaban utama.
+- **Memori dan skill native.** Agen memakai memori Claude Code (`CLAUDE.md`) serta skill di `~/.claude` dan folder `.claude` proyek, persis seperti Claude Code CLI dan ekstensi VSCode.
+
+### Diubah
+
+- **Mesin agent baru.** Pemakaian tool lebih cepat dan andal dengan model yang sama, caching prompt native, kompaksi konteks otomatis native, dan skema tool MCP hanya dimuat saat dibutuhkan — konteks awal jauh lebih kecil.
+- **Satu jenis provider: endpoint Anthropic-compatible** (base URL + token + header kustom), misalnya gateway Strata. Daftar model tetap dibaca dari `/v1/models`.
+- Sakelar **Izinkan subagent** dan mode **Read-only** kini benar-benar memblokir tool subagent mesin baru dan PowerShell; mematikan alat memblokir semua tool builtin.
+
+### Dihapus
+
+- **Provider OpenAI dan ChatGPT.** Arahkan Pengaturan → Koneksi ke endpoint Anthropic-compatible.
+- **Halaman Skill dan katalog skill bawaan.** Skill kini datang dari setelan Claude Code Anda: `~/.claude/skills` dan `.claude` proyek.
+- **Memori lintas sesi, RTK, dan Headroom.** Memori kini native; penghematan token ditangani mesin (caching prompt, skema MCP tertunda, kompaksi otomatis).
+
 ## 1.0.59 - 18 Desember 2026
 
 Kini Anda bisa mengikuti apa yang dikerjakan subagent selagi ia bekerja.
