@@ -4,6 +4,19 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.2.0 - 18 Desember 2026
+
+Agen kembali berjalan di aplikasi yang diinstal, dan skill bawaan plus halaman Skill di Pengaturan kembali.
+
+### Diperbaiki
+
+- **Agen kembali berjalan di aplikasi yang diinstal.** Pada 1.1.0, aplikasi yang diinstal tidak bisa menjalankan mesin Claude Code dari dalam paket aplikasi, sehingga setiap giliran gagal dengan galat "failed to launch". Mesin kini berjalan normal dan setiap giliran bekerja kembali.
+
+### Ditambahkan
+
+- **Skill bawaan kembali.** Katalog 52 skill kurasi — termasuk standar Acelogic untuk pekerjaan backend, web, dan Flutter — ikut aplikasi dan dimuat otomatis, sehingga agen bisa langsung memakainya tanpa penyiapan apa pun.
+- **Halaman Skill di Pengaturan kembali.** Telusuri skill bawaan, tambahkan skill Anda sendiri, dan hapus skill yang Anda tambahkan. Skill yang ditambahkan tersimpan di `~/.claude/skills` dan dipakai bersama Claude Code CLI dan ekstensi VSCode.
+
 ## 1.1.0 - 18 Desember 2026
 
 Agen kini berjalan di mesin baru (Claude Agent SDK): model yang sama menjawab lebih cepat dan lebih andal memakai tool — plus lampiran gambar, memori native, dan skill native.

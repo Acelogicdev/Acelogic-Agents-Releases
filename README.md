@@ -29,7 +29,7 @@ Repositori ini hanya berisi installer resmi dan catatan rilis. Kode sumber aplik
 | 🎙️ **Suara, layar, dan kamera** | Dikte, live voice tanpa tangan, dan agent yang bisa melihat layar atau kamera Anda. |
 | 📄 **Dokumen dan gambar** | Membaca PDF/Word/Excel, membuat PDF/DOCX/XLSX/CSV/HTML, dan membuat gambar dengan ComfyUI lokal. |
 | 💸 **Hemat token** | Caching prompt native, skema tool MCP ditunda otomatis, prompt awal kecil, dan konteks dipadatkan otomatis. |
-| 🧠 **Ingat dan belajar** | Memori dan skill native Claude Code (`CLAUDE.md`, `~/.claude`) dan server MCP. |
+| 🧠 **Ingat dan belajar** | Memori dan skill native Claude Code (`CLAUDE.md`, `~/.claude`), 52 skill kurasi bawaan, dan server MCP. |
 | 🔒 **Aman secara bawaan** | Mode Read-only / Full akses, trust workspace seperti VS Code, dan log audit untuk remote. |
 
 ## Unduh
@@ -56,7 +56,7 @@ Aplikasi memperbarui dirinya sendiri: mengecek halaman Releases 10 detik setelah
 - **Konteks dipadatkan otomatis** saat mendekati batas model, plus tombol padatkan manual dan meteran konteks yang diperbarui live.
 - **Paham bahasa sehari-hari.** Slang, singkatan, salah ketik, dan campuran bahasa dimengerti; "ya" atau "lanjut" menjalankan usulan sebelumnya. Opsional: **terjemahan otomatis** prompt ke bahasa Inggris (tanpa API key) agar model kecil lebih patuh.
 - **Asisten umum juga.** Tanpa workspace, agent tetap bisa diajak diskusi, menjawab pertanyaan, dan mengecek fakta (spesifikasi komputer, versi terbaru sebuah tool, layanan terhubung) sebelum menjawab.
-- **Memori dan skill native** seperti Claude Code CLI: preferensi, fakta, dan keputusan penting hidup di `CLAUDE.md`/`~/.claude` Anda dan dipakai di semua percakapan.
+- **Memori dan skill native** seperti Claude Code CLI: preferensi, fakta, dan keputusan penting hidup di `CLAUDE.md`/`~/.claude` Anda dan dipakai di semua percakapan, plus 52 skill kurasi bawaan yang ikut aplikasi.
 - **Instruksi kustom** yang bisa diedit dan dikembalikan ke bawaan kapan saja.
 
 ### 📂 Workspace dan editor
@@ -100,7 +100,7 @@ Aplikasi memperbarui dirinya sendiri: mengecek halaman Releases 10 detik setelah
 
 ### 🧠 Skill dan MCP
 
-- **Skill native Claude Code** dari `~/.claude/skills` dan `.claude` proyek dimuat otomatis saat relevan, persis seperti di CLI/VSCode. Tambahkan skill Anda sendiri di sana.
+- **Skill native Claude Code** dari `~/.claude/skills` dan `.claude` proyek dimuat otomatis saat relevan, persis seperti di CLI/VSCode, plus **52 skill kurasi bawaan** yang ikut aplikasi. Tambahkan skill Anda sendiri di **Pengaturan → Skill** (tersimpan di `~/.claude/skills`, dipakai bersama CLI/VSCode).
 - **Server MCP** lewat stdio, HTTP, atau SSE. Impor sekali klik dari Claude Code, Claude Desktop, Cursor, Windsurf, atau VS Code, atau dari file JSON mana pun. `.mcp.json` per proyek ikut dibaca.
 - Dukungan knowledge graph kode (codebase-memory MCP) untuk pertanyaan arsitektur, rantai pemanggilan, dan dampak perubahan.
 
@@ -194,7 +194,7 @@ Model tanpa kemampuan tool calling dinonaktifkan karena aplikasi berjalan dalam 
 - **Documents and images.** Read PDF, DOCX, and XLSX up to 50 MB; create PDF, DOCX, XLSX with formulas, CSV, HTML, Markdown, JSON, XML, and SVG; attach up to 8 files; generate and edit images on your own GPU with a local ComfyUI that the app starts and stops for you.
 - **Any Anthropic-compatible endpoint.** Local servers or remote gateways with token and custom headers in one searchable model list; per-model thinking effort and format, per-model sampling with Qwen presets, no short timeouts that cut slow local models off, clear provider errors, automatic retries, and web search and fetch.
 - **Token saving.** Native prompt caching; MCP tool schemas load only when needed, keeping the starting prompt small; automatic context compaction.
-- **Skills and MCP.** Native Claude Code skills from `~/.claude` and the project's `.claude` folder, and MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, Windsurf, or VS Code or from JSON files.
+- **Skills and MCP.** Native Claude Code skills from `~/.claude` and the project's `.claude` folder, plus a curated catalog of 52 built-in skills that ships with the app; add your own in Settings → Skills (saved to `~/.claude/skills`, shared with the CLI and VSCode extension). MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, Windsurf, or VS Code or from JSON files.
 - **Telegram remote.** Pair your own bot, send tasks from your phone, watch live progress, answer agent questions with buttons, and send or receive files. Read-only by default; with full access you can switch every agent feature, including device control, from the chat. Encrypted token and an audit log.
 - **Voice, screen, and camera.** Dictation, full-screen hands-free live voice you can interrupt, on-device Whisper or Cloudflare Workers AI transcription, selectable reader voices, and screen and camera sharing with vision models.
 - **Device control on Windows.** Screenshots, clicks, typing, shortcuts, apps, windows, media, clipboard, and PowerShell across every monitor, only with the toggle on and Full access chosen.

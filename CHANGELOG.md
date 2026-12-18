@@ -4,6 +4,19 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.2.0 - 18 December 2026
+
+The agent works again in the installed app, and the built-in skills and the Skills settings page are back.
+
+### Fixed
+
+- **The agent works again in the installed app.** In 1.1.0, the installed app could not launch the Claude Code engine from inside the app package, so every run failed with a "failed to launch" error. The engine now launches correctly and every run works again.
+
+### Added
+
+- **Built-in skills are back.** A curated catalog of 52 skills — including the Acelogic standards for backend, web, and Flutter work — ships with the app and loads automatically, so the agent can use them right away without any setup.
+- **The Skills page in Settings is back.** Browse the built-in skills, add your own, and remove the ones you added. Added skills are saved to `~/.claude/skills` and shared with the Claude Code CLI and VSCode extension.
+
 ## 1.1.0 - 18 December 2026
 
 The agent now runs on a new engine (Claude Agent SDK): the same model answers faster and handles tools more reliably — and image attachments, native memory, and native skills arrive.
