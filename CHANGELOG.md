@@ -4,6 +4,14 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.2.2 - 19 December 2026
+
+The context meter now shows your real context instead of a number that kept growing.
+
+### Fixed
+
+- **The context indicator shows the true context.** Previously it summed the prompt tokens of every request in a run, so after a long run it claimed millions of tokens used and 100% full even though the real context was far below the limit, and it stopped updating once a turn finished. It now reads the engine's own context report: it moves live while the agent works, shows the real context when a turn ends, and follows compaction immediately.
+
 ## 1.2.1 - 18 December 2026
 
 Skills you add in Acelogic Agent now live in the app's own folder, fully separate from Claude Code CLI and VSCode.

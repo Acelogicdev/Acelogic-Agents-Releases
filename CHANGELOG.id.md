@@ -4,6 +4,14 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.2.2 - 19 Desember 2026
+
+Meter konteks kini menampilkan konteks Anda yang sesungguhnya, bukan angka yang terus membengkak.
+
+### Diperbaiki
+
+- **Indikator konteks kini menampilkan konteks nyata.** Sebelumnya meter menjumlahkan token prompt semua request dalam satu run, sehingga setelah run panjang meter mengklaim juta-juta token terpakai dan 100% penuh meski konteks sebenarnya masih jauh di bawah limit, dan berhenti bergerak setelah giliran selesai. Kini meter membaca laporan konteks dari mesin: bergerak live selagi agen bekerja, menampilkan konteks nyata saat giliran selesai, dan langsung mengikuti kompaksi.
+
 ## 1.2.1 - 18 Desember 2026
 
 Skill yang Anda tambahkan di Acelogic Agent kini tinggal di folder milik aplikasi sendiri, terpisah penuh dari Claude Code CLI dan VSCode.
