@@ -4,6 +4,14 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.2.1 - 18 Desember 2026
+
+Skill yang Anda tambahkan di Acelogic Agent kini tinggal di folder milik aplikasi sendiri, terpisah penuh dari Claude Code CLI dan VSCode.
+
+### Diubah
+
+- **Skill app terpisah dari Claude Code CLI/VSCode.** Skill yang ditambahkan di Pengaturan → Skill disimpan di `~/.acelogic-agent/skills`, bukan lagi di `~/.claude/skills`, sehingga tambah/hapus dari aplikasi tidak pernah menyentuh setelan Claude Code Anda. Agen hanya memuat skill bawaan dan skill app Anda sendiri; skill di `~/.claude/skills` dan `.claude/skills` proyek tidak lagi dipakai agen. Memori `CLAUDE.md` tetap bekerja seperti CLI. Skill yang dulu Anda tambahkan (masih di `~/.claude/skills`) tidak lagi dimuat — tambahkan ulang di Pengaturan → Skill bila dibutuhkan di agen.
+
 ## 1.2.0 - 18 Desember 2026
 
 Agen kembali berjalan di aplikasi yang diinstal, dan skill bawaan plus halaman Skill di Pengaturan kembali.

@@ -4,6 +4,14 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.2.1 - 18 December 2026
+
+Skills you add in Acelogic Agent now live in the app's own folder, fully separate from Claude Code CLI and VSCode.
+
+### Changed
+
+- **App skills are separate from Claude Code CLI/VSCode.** Skills added in Settings → Skills are saved to `~/.acelogic-agent/skills` instead of `~/.claude/skills`, so adding or removing them from the app never touches your Claude Code setup. The agent loads only its built-in skills and your own app skills; skills in `~/.claude/skills` and a project's `.claude/skills` are no longer used by the agent. `CLAUDE.md` memory still works like the CLI. Skills you added in an earlier version (still in `~/.claude/skills`) are not loaded anymore — add them again in Settings → Skills if you need them in the agent.
+
 ## 1.2.0 - 18 December 2026
 
 The agent works again in the installed app, and the built-in skills and the Skills settings page are back.
