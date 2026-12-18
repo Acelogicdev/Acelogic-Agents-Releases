@@ -4,6 +4,14 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.0.59 - 18 Desember 2026
+
+Kini Anda bisa mengikuti apa yang dikerjakan subagent selagi ia bekerja.
+
+### Ditambahkan
+
+- Langkah yang dijalankan subagent (membaca file, mencari, menjalankan perintah, mengedit) kini tampil di chat, menjorok di bawah kartu **Subagent**-nya. Bila beberapa subagent berjalan bersamaan, langkah masing-masing tetap berada di bawah kartunya sendiri. Token yang dihasilkan subagent juga ikut dihitung di progres live.
+
 ## 1.0.58 - 18 Desember 2026
 
 Subagent kini bisa dinyalakan, dan jumlah request yang berjalan bersamaan bisa dibatasi, berguna untuk server AI lokal.
