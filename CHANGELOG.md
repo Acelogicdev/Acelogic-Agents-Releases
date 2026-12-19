@@ -4,6 +4,22 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.2 - 20 December 2026
+
+Background work is now visible, and slow local models are handled better.
+
+### Added
+
+- **Max parallel requests is back.** In Settings → Chat, choose 1, 2, 3, 4, or no limit (default 2). The main agent, subagents, and background chats share the limit, and extra requests wait their turn. Match it to the parallel slots of your local model server.
+- **Send a message while background tasks run.** When the agent is only waiting for background tasks, you can send messages and attachments. It answers in the same conversation and the tasks keep running.
+- **Background task status.** The chat shows how many background commands and subagents are still running, and their names. Telegram shows this too.
+
+### Fixed
+
+- **The agent's follow-up answer now appears.** When a background task finishes, the answer the agent writes next is shown in the chat. Before, it was lost.
+- **Slow local models are no longer cut off after about 5 minutes.** The app now waits up to 1 hour for a response instead of dropping the request and starting over.
+- **Stop also ends background tasks.** Background commands no longer keep running after you stop the agent.
+
 ## 1.3.1 - 19 December 2026
 
 Workspaces with many repositories are easier to navigate.

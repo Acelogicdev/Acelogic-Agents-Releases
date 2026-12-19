@@ -4,6 +4,22 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.2 - 20 Desember 2026
+
+Pekerjaan di latar belakang kini terlihat, dan model lokal yang lambat ditangani lebih baik.
+
+### Ditambahkan
+
+- **Request paralel maksimal kembali.** Di Pengaturan → Chat, pilih 1, 2, 3, 4, atau tanpa batas (bawaan 2). Agen utama, subagent, dan chat latar berbagi batas yang sama, dan request selebihnya menunggu giliran. Samakan dengan jumlah slot paralel server model lokal Anda.
+- **Kirim pesan selagi tugas latar berjalan.** Saat agen hanya menunggu tugas latar, Anda bisa mengirim pesan dan lampiran. Agen menjawab di percakapan yang sama dan tugasnya tetap berjalan.
+- **Status tugas latar belakang.** Chat menampilkan jumlah dan nama perintah latar serta subagent yang masih berjalan. Telegram juga menampilkannya.
+
+### Diperbaiki
+
+- **Jawaban lanjutan agen kini tampil.** Saat tugas latar selesai, jawaban yang ditulis agen berikutnya muncul di chat. Sebelumnya jawaban itu hilang.
+- **Model lokal yang lambat tidak lagi diputus setelah sekitar 5 menit.** Aplikasi kini menunggu jawaban sampai 1 jam, tidak lagi memutus request dan mengulangnya dari awal.
+- **Stop juga menghentikan tugas latar.** Perintah latar tidak lagi tetap berjalan setelah agen dihentikan.
+
 ## 1.3.1 - 19 Desember 2026
 
 Workspace dengan banyak repo kini lebih mudah dijelajahi.
