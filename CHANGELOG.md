@@ -4,6 +4,20 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.0 - 19 December 2026
+
+Acelogic Agent now stands on its own: its memory, settings, and sessions are fully separate from Claude Code CLI and VSCode.
+
+### Added
+
+- **Memory page in Settings.** Turn the agent's automatic memory on or off, or reset everything it has saved. The same switch is available in the Telegram `/features` command. Turning memory off keeps what is already saved.
+
+### Changed
+
+- **Memory has its own folder.** The agent saves memories per workspace in `~/.acelogic-agent/memory` instead of sharing a folder with Claude Code CLI/VSCode. Memories saved by earlier versions are not moved, so the agent starts with an empty memory.
+- **Your global Claude Code setup no longer affects the agent.** `CLAUDE.md`, rules, settings, hooks, and plugins in `~/.claude` are not loaded anymore. Write your global instructions in Settings → Instructions instead. A project's own `CLAUDE.md` and `.claude` settings still load in trusted workspaces, and earlier conversations can still be continued.
+- **More complete default instructions.** The agent's built-in coding rules now spell out when code comments are allowed and how web dashboards are built. Custom instructions you saved are not changed.
+
 ## 1.2.2 - 19 December 2026
 
 The context meter now shows your real context instead of a number that kept growing.

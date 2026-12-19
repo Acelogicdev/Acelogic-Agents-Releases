@@ -29,7 +29,7 @@ Repositori ini hanya berisi installer resmi dan catatan rilis. Kode sumber aplik
 | 🎙️ **Suara, layar, dan kamera** | Dikte, live voice tanpa tangan, dan agent yang bisa melihat layar atau kamera Anda. |
 | 📄 **Dokumen dan gambar** | Membaca PDF/Word/Excel, membuat PDF/DOCX/XLSX/CSV/HTML, dan membuat gambar dengan ComfyUI lokal. |
 | 💸 **Hemat token** | Caching prompt native, skema tool MCP ditunda otomatis, prompt awal kecil, dan konteks dipadatkan otomatis. |
-| 🧠 **Ingat dan belajar** | Memori native Claude Code (`CLAUDE.md`), 52 skill kurasi bawaan + skill tambahan milik aplikasi, dan server MCP. |
+| 🧠 **Ingat dan belajar** | Memori otomatis per workspace milik aplikasi, 52 skill kurasi bawaan + skill tambahan milik aplikasi, dan server MCP. |
 | 🔒 **Aman secara bawaan** | Mode Read-only / Full akses, trust workspace seperti VS Code, dan log audit untuk remote. |
 
 ## Unduh
@@ -56,7 +56,7 @@ Aplikasi memperbarui dirinya sendiri: mengecek halaman Releases 10 detik setelah
 - **Konteks dipadatkan otomatis** saat mendekati batas model, plus tombol padatkan manual dan meteran konteks yang diperbarui live.
 - **Paham bahasa sehari-hari.** Slang, singkatan, salah ketik, dan campuran bahasa dimengerti; "ya" atau "lanjut" menjalankan usulan sebelumnya. Opsional: **terjemahan otomatis** prompt ke bahasa Inggris (tanpa API key) agar model kecil lebih patuh.
 - **Asisten umum juga.** Tanpa workspace, agent tetap bisa diajak diskusi, menjawab pertanyaan, dan mengecek fakta (spesifikasi komputer, versi terbaru sebuah tool, layanan terhubung) sebelum menjawab.
-- **Memori native** seperti Claude Code CLI: preferensi, fakta, dan keputusan penting hidup di `CLAUDE.md` Anda dan dipakai di semua percakapan, plus 52 skill kurasi bawaan yang ikut aplikasi.
+- **Memori otomatis**: agen menyimpan preferensi, fakta, dan keputusan penting per workspace di `~/.acelogic-agent/memory`, terpisah dari Claude Code CLI/VSCode, dan bisa dimatikan atau direset di **Pengaturan → Memori**. Ada juga 52 skill kurasi bawaan yang ikut aplikasi.
 - **Instruksi kustom** yang bisa diedit dan dikembalikan ke bawaan kapan saja.
 
 ### 📂 Workspace dan editor
@@ -189,7 +189,7 @@ Model tanpa kemampuan tool calling dinonaktifkan karena aplikasi berjalan dalam 
 
 - **An agent that finishes the job.** File, search, shell, and Git tools; it runs your project's type checks, lint, and tests and fixes what they find, writes a small focused test when a project has none, and ends each turn with a summary of every changed file.
 - **Visible work.** A task plan, a step-by-step activity timeline, live tokens per second, clickable answers when the agent needs a decision, a real Stop, and chats that keep running in the background while you start another.
-- **Long sessions.** Native Claude Code memory (`CLAUDE.md`), automatic context compaction, editable custom instructions, and optional automatic translation of prompts to English.
+- **Long sessions.** Automatic per-workspace memory owned by the app (switch it off or reset it in Settings → Memory), automatic context compaction, editable custom instructions, and optional automatic translation of prompts to English.
 - **Workspace and editor.** Multiple folders with or without Git, VS Code-style workspace trust and Restricted Mode, Git status markers, a Git panel, a built-in terminal, and a preview panel with a code editor, change gutter, Markdown, image, PDF, XLSX, CSV, and DOCX previews, and a sandboxed browser with DevTools.
 - **Documents and images.** Read PDF, DOCX, and XLSX up to 50 MB; create PDF, DOCX, XLSX with formulas, CSV, HTML, Markdown, JSON, XML, and SVG; attach up to 8 files; generate and edit images on your own GPU with a local ComfyUI that the app starts and stops for you.
 - **Any Anthropic-compatible endpoint.** Local servers or remote gateways with token and custom headers in one searchable model list; per-model thinking effort and format, per-model sampling with Qwen presets, no short timeouts that cut slow local models off, clear provider errors, automatic retries, and web search and fetch.

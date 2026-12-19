@@ -4,6 +4,20 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.0 - 19 Desember 2026
+
+Acelogic Agent kini berdiri sendiri: memori, setelan, dan sesinya terpisah penuh dari Claude Code CLI dan VSCode.
+
+### Ditambahkan
+
+- **Halaman Memori di Pengaturan.** Nyalakan atau matikan memori otomatis agen, atau reset semua yang sudah disimpan. Sakelar yang sama tersedia di perintah Telegram `/features`. Mematikan memori tidak menghapus yang sudah tersimpan.
+
+### Diubah
+
+- **Memori punya folder sendiri.** Agen menyimpan memori per workspace di `~/.acelogic-agent/memory`, tidak lagi berbagi folder dengan Claude Code CLI/VSCode. Memori dari versi sebelumnya tidak dipindahkan, jadi agen mulai dengan memori kosong.
+- **Setelan global Claude Code tidak lagi memengaruhi agen.** `CLAUDE.md`, rules, setelan, hook, dan plugin di `~/.claude` tidak dimuat lagi. Tulis instruksi global Anda di Pengaturan → Instruksi. `CLAUDE.md` dan setelan `.claude` milik proyek tetap dimuat di workspace terpercaya, dan percakapan lama tetap bisa dilanjutkan.
+- **Instruksi bawaan lebih lengkap.** Aturan kode bawaan agen kini merinci kapan komentar kode diperbolehkan dan bagaimana dashboard web dibangun. Instruksi kustom yang sudah Anda simpan tidak diubah.
+
 ## 1.2.2 - 19 Desember 2026
 
 Meter konteks kini menampilkan konteks Anda yang sesungguhnya, bukan angka yang terus membengkak.
