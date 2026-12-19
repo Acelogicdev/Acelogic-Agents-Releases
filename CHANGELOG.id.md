@@ -4,6 +4,14 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.1 - 19 Desember 2026
+
+Workspace dengan banyak repo kini lebih mudah dijelajahi.
+
+### Diubah
+
+- **Judul Ruang kerja tetap terlihat saat digulir.** Di panel kanan, judul beserta tombol muat ulang dan tambah folder kini menempel di atas daftar, dan jumlah repo ditampilkan di samping judul, sehingga jelas bila masih ada repo lain di bawah.
+
 ## 1.3.0 - 19 Desember 2026
 
 Acelogic Agent kini berdiri sendiri: memori, setelan, dan sesinya terpisah penuh dari Claude Code CLI dan VSCode.

@@ -4,6 +4,14 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.1 - 19 December 2026
+
+Workspaces with many repositories are easier to navigate.
+
+### Changed
+
+- **The Workspace header stays visible while you scroll.** In the right panel, the title and the refresh and add-folder buttons now stay at the top of the list, and the number of repositories is shown next to the title, so it is clear when there are more below.
+
 ## 1.3.0 - 19 December 2026
 
 Acelogic Agent now stands on its own: its memory, settings, and sessions are fully separate from Claude Code CLI and VSCode.
