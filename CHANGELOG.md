@@ -4,6 +4,22 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.3 - 20 December 2026
+
+A new look, and agent answers that are easier to read.
+
+### Changed
+
+- **New look inspired by [Beautiful UI](https://www.beautifului.dev/).** The Dark and Light themes now use layered neutral greys with a blue accent, thin borders, and soft shadows. The other colour themes keep their own palettes.
+- **Inter and JetBrains Mono are included.** The app looks the same on every computer without installing fonts.
+- **Agent steps are easier to scan.** Tool names are bold, with the file or command in a chip next to them. Files the agent changed appear as chips below the summary; click one to open a preview.
+
+### Fixed
+
+- **Tables and lists now display properly in answers.** Tables, bulleted, numbered, and nested lists, checklists, headings, bold, italic, and quotes are formatted. Before, tables showed as raw text and list markers were missing.
+- **The chat stays on the latest message.** Auto-scroll could stop after you sent a prompt, especially a long one, or while the agent was answering. Scroll up to read older messages; go back to the bottom or press the arrow button to follow again.
+- **The send button is no longer cut off in narrow windows.**
+
 ## 1.3.2 - 20 December 2026
 
 Background work is now visible, and slow local models are handled better.

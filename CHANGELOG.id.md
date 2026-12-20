@@ -4,6 +4,22 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.3 - 20 Desember 2026
+
+Tampilan baru, dan jawaban agen yang lebih mudah dibaca.
+
+### Diubah
+
+- **Tampilan baru yang terinspirasi dari [Beautiful UI](https://www.beautifului.dev/).** Tema Gelap dan Terang kini memakai abu netral berlapis dengan aksen biru, garis tipis, dan bayangan halus. Tema warna lain tetap dengan paletnya sendiri.
+- **Font Inter dan JetBrains Mono sudah disertakan.** Tampilan aplikasi sama di setiap komputer tanpa perlu memasang font.
+- **Langkah agen lebih mudah dibaca.** Nama alat tampil tebal, dengan berkas atau perintahnya di dalam chip. Berkas yang diubah agen muncul sebagai chip di bawah ringkasan; klik untuk membuka pratinjau.
+
+### Diperbaiki
+
+- **Tabel dan daftar kini tampil dengan benar di jawaban.** Tabel, daftar berpoin, bernomor, dan bertingkat, daftar centang, judul, teks tebal, miring, dan kutipan sudah terformat. Sebelumnya tabel muncul sebagai teks mentah dan tanda daftar hilang.
+- **Chat tetap di pesan terbaru.** Gulir otomatis kadang berhenti setelah prompt dikirim, terutama prompt panjang, atau saat agen menjawab. Gulir ke atas untuk membaca pesan lama; kembali ke bawah atau tekan tombol panah untuk mengikuti lagi.
+- **Tombol kirim tidak lagi terpotong di jendela sempit.**
+
 ## 1.3.2 - 20 Desember 2026
 
 Pekerjaan di latar belakang kini terlihat, dan model lokal yang lambat ditangani lebih baik.
