@@ -4,6 +4,16 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.4 - 20 December 2026
+
+Long conversations open quickly and stay smooth.
+
+### Fixed
+
+- **Long sessions no longer freeze the app.** Opening a session with thousands of messages could freeze the app for several seconds. In our test, a session with 2,000 messages went from about 5 seconds to 0.2 seconds.
+- **Typing and answers stay smooth in long sessions.** The chat shows the latest messages first and loads older ones as you scroll up.
+- **Agent notes stay inside their steps after you reopen a session.** Before, text the agent wrote while working came back as separate answers. Older sessions are tidied up when you open them.
+
 ## 1.3.3 - 20 December 2026
 
 A new look, and agent answers that are easier to read.

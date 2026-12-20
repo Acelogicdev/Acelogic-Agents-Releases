@@ -4,6 +4,16 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.4 - 20 Desember 2026
+
+Percakapan panjang terbuka cepat dan tetap lancar.
+
+### Diperbaiki
+
+- **Sesi panjang tidak lagi membuat aplikasi membeku.** Membuka sesi berisi ribuan pesan bisa membekukan aplikasi beberapa detik. Dalam uji kami, sesi berisi 2.000 pesan turun dari sekitar 5 detik menjadi 0,2 detik.
+- **Mengetik dan menerima jawaban tetap lancar di sesi panjang.** Chat menampilkan pesan terbaru dulu, lalu memuat pesan lama saat Anda menggulir ke atas.
+- **Catatan agen tetap berada di langkah kerjanya setelah sesi dibuka lagi.** Sebelumnya, teks yang ditulis agen saat bekerja muncul kembali sebagai jawaban terpisah. Sesi lama dirapikan saat Anda membukanya.
+
 ## 1.3.3 - 20 Desember 2026
 
 Tampilan baru, dan jawaban agen yang lebih mudah dibaca.
