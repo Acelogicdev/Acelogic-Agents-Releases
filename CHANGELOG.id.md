@@ -4,6 +4,24 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.6 - 21 Desember 2026
+
+Status yang tampil saat agen bekerja kini sesuai dengan yang sebenarnya dikerjakan.
+
+### Diubah
+
+- **Satu tampilan untuk semua status kerja.** Baris di atas kolom pesan, status di percakapan, dan penanda sesi yang berjalan memakai spinner dan teks berkilau yang sama.
+- **Baris status lebih pendek.** Isinya hanya status dan kecepatan, atau jumlah tugas latar. Arahkan kursor ke baris itu untuk melihat nama tugas dan jumlah token.
+- **Bahasa bawaan Inggris di semua bagian.** Menu klik kanan dan pesan pemadatan konteks kini mengikuti bahasa aplikasi, tidak lagi selalu Indonesia. Bahasa yang sudah Anda pilih tidak berubah.
+
+### Diperbaiki
+
+- **Status mengikuti pekerjaan yang sebenarnya.** Kini terlihat saat agen menunggu model, menyiapkan berkas, atau mencoba ulang ke provider yang sibuk, lengkap dengan hitung mundur. "Memakai alat" bertahan sampai semua perintah selesai, dan "Menunggu jawaban Anda" tidak lagi tertimpa status lain.
+- **Angka tok/s mencakup proses berpikir dan isi berkas.** Sebelumnya hanya teks jawaban yang dihitung.
+- **Satu langkah gagal tidak lagi menandai seluruh jawaban gagal.** Jumlah langkah gagal tetap terlihat. "Gagal" kini berarti jawaban berhenti karena galat, dan jawaban yang Anda hentikan tampil "Dihentikan".
+- **Galat selalu tampil di percakapan**, termasuk saat provider gagal tepat setelah agen menjalankan alat.
+- **Rincian langkah menampilkan lama tiap perintah.**
+
 ## 1.3.5 - 21 Desember 2026
 
 Rencana kerja agen kembali tampil, dan pengaturan model kini benar-benar sampai ke model.

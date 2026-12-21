@@ -4,6 +4,24 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.6 - 21 December 2026
+
+The status you see while the agent works now matches what it is really doing.
+
+### Changed
+
+- **One look for every working status.** The line above the message box, the status in the chat, and the marker on running sessions share the same spinner and shimmering text.
+- **A shorter status line.** It shows only the current state and speed, or the number of background tasks. Hover over it for task names and token counts.
+- **English is the default everywhere.** The right-click menu and the context compaction message now follow the app language instead of always being Indonesian. The language you already chose stays as it is.
+
+### Fixed
+
+- **The status follows the actual work.** You can now see when the agent is waiting for the model, preparing a file, or retrying a busy provider, with a countdown. "Using tools" stays until every command has finished, and "Waiting for your answer" is no longer replaced by another status.
+- **The tok/s figure includes thinking and file contents.** Before, it counted only the answer text.
+- **One failed step no longer marks the whole reply as failed.** The number of failed steps is still shown. "Failed" now means the reply ended with an error, and replies you stop say "Stopped".
+- **Errors always appear in the chat**, including when the provider fails right after the agent ran a tool.
+- **Step details show how long each command took.**
+
 ## 1.3.5 - 21 December 2026
 
 The agent's plan is back, and your model settings now reach the model.
