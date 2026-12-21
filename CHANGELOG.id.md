@@ -4,6 +4,23 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.5 - 21 Desember 2026
+
+Rencana kerja agen kembali tampil, dan pengaturan model kini benar-benar sampai ke model.
+
+**Sebelum memperbarui:** pengaturan temperature, sampling, dan thinking yang pernah Anda simpan sebelumnya diabaikan dan kini berlaku. Bila provider menolak salah satunya, kosongkan di Pengaturan → Chat.
+
+### Diperbaiki
+
+- **Agen menampilkan rencananya lagi.** Untuk tugas dengan beberapa langkah, daftar langkah muncul di atas kolom pesan dan diperbarui selama pekerjaan berjalan.
+- **Header kustom dikirim saat agen berjalan.** Sebelumnya header hanya dipakai untuk mengambil daftar model dan panjang konteks.
+- **Temperature, Top P, Top K, Min P, dan Presence penalty kini sampai ke model.**
+- **Mematikan thinking kini benar-benar menghentikannya.** Sakelar dan tingkat upaya mengubah permintaan, bukan hanya tampilan aplikasi. Sebagian model Claude tetap berpikir walau dimatikan.
+- **Mode read-only tidak lagi bisa membuat git worktree.** Alat penjadwalan agen juga dimatikan di semua mode, karena jadwalnya hilang saat agen selesai.
+- **Perintah agen muncul lagi di panel terminal.** Penanda perubahan file disegarkan setelah tiap perintah, dan diff menampilkan nomor baris yang sebenarnya.
+- **Hasil alat mudah dibaca.** Hasil dari server MCP tampil sebagai teks biasa, bukan JSON mentah, dan alat bawaan aplikasi kembali memakai nama serta ikonnya.
+- **Gambar buatan agen terkirim lagi ke Telegram.**
+
 ## 1.3.4 - 20 Desember 2026
 
 Percakapan panjang terbuka cepat dan tetap lancar.

@@ -4,6 +4,23 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.5 - 21 December 2026
+
+The agent's plan is back, and your model settings now reach the model.
+
+**Before you update:** temperature, sampling, and thinking settings you saved earlier were ignored and now take effect. If your provider rejects one, clear it in Settings → Chat.
+
+### Fixed
+
+- **The agent shows its plan again.** For tasks with several steps, the step list appears above the message box and is updated as work progresses.
+- **Custom headers are sent when the agent runs.** Before, they were only used to list models and read the context length.
+- **Temperature, Top P, Top K, Min P, and Presence penalty now reach the model.**
+- **Turning thinking off now stops it.** The switch and the effort level change the request, not only what the app shows. Some Claude models keep thinking even when it is off.
+- **Read-only mode can no longer create git worktrees.** The agent's scheduling tools are also off in every mode, because their schedules were lost when the agent finished.
+- **Agent commands appear in the terminal panel again.** File change markers refresh after each command, and diffs show the real line numbers.
+- **Tool results are readable.** Results from MCP servers show as plain text instead of raw JSON, and the app's own tools have their names and icons back.
+- **Images the agent generates are sent to Telegram again.**
+
 ## 1.3.4 - 20 December 2026
 
 Long conversations open quickly and stay smooth.
