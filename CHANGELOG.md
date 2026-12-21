@@ -4,6 +4,18 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.7 - 21 December 2026
+
+Questions from the agent are easier to answer, and file changes are visible without opening the file.
+
+### Changed
+
+- **A new question card.** Questions appear one at a time, and picking a single-choice answer moves you to the next one. You can go back, type your own answer, or skip one question and keep the others. Nothing is sent until you press "Send answer", or skip the last question after answering another. The X closes the card without answering.
+- **See what changed by hovering.** Hover over a file under the agent's reply to preview its changes, and click "+N more" to show every file.
+- **Clearer steps.** An arrow appears when you hover over a step that opens.
+- **New working indicators.** An animated pixel grid replaces the spinner, and plan steps have new marks for running, done, and failed.
+- **"Waiting for the model" is now "Processing".**
+
 ## 1.3.6 - 21 December 2026
 
 The status you see while the agent works now matches what it is really doing.

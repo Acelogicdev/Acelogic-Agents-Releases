@@ -4,6 +4,18 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.7 - 21 Desember 2026
+
+Pertanyaan dari agen lebih mudah dijawab, dan perubahan berkas terlihat tanpa membuka berkasnya.
+
+### Diubah
+
+- **Kartu pertanyaan baru.** Pertanyaan tampil satu per satu, dan memilih jawaban tunggal langsung membawa Anda ke pertanyaan berikutnya. Anda bisa kembali, mengetik jawaban sendiri, atau melewati satu pertanyaan tanpa kehilangan jawaban lain. Jawaban baru terkirim setelah Anda menekan "Kirim jawaban", atau melewati pertanyaan terakhir setelah menjawab yang lain. Tombol X menutup kartu tanpa menjawab.
+- **Lihat perubahan dengan mengarahkan kursor.** Arahkan kursor ke berkas di bawah jawaban agen untuk melihat perubahannya, dan klik "+N lainnya" untuk menampilkan semua berkas.
+- **Langkah lebih jelas.** Panah muncul saat kursor berada di langkah yang bisa dibuka.
+- **Penanda kerja baru.** Kisi piksel bergerak menggantikan spinner, dan langkah rencana memakai tanda baru untuk berjalan, selesai, dan gagal.
+- **"Menunggu model" kini menjadi "Memproses".**
+
 ## 1.3.6 - 21 Desember 2026
 
 Status yang tampil saat agen bekerja kini sesuai dengan yang sebenarnya dikerjakan.
