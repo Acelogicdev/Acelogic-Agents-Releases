@@ -4,6 +4,26 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.9 - 22 Desember 2026
+
+Buat model 3D dari gambar atau deskripsi, unduh model gambar dari link Hugging Face, dan sambungkan ke Blender serta Unreal Engine.
+
+### Ditambahkan
+
+- **Model 3D untuk game dan Blender (Windows).** Lampirkan gambar lalu ketik `/3d`, tulis bendanya seperti `/3d wooden treasure chest`, atau tekan tombol kubus di hasil gambar. Hasilnya file GLB berwarna yang bisa diputar di chat dan diimpor ke Blender, Unreal Engine, Unity, atau Godot. Unduh TripoSR (sekitar 0,44 GB) satu kali di Pengaturan → Generate gambar. Paling cocok untuk properti dan bentuk sederhana; modelnya tanpa rig atau tekstur terpisah.
+- **Gaya gambar.** Ketik `/gambar`, pilih Realistis, Render 3D, Unreal Engine, Karakter game, Item game, atau Environment, lalu cukup tulis subjeknya.
+- **Unduh model dari link Hugging Face.** Tempel link di Pengaturan → Generate gambar. Aplikasi mengenali modelnya, menandai versi yang cocok untuk komputer Anda, dan ikut mengunduh file pendukung yang kurang. Model yang mewajibkan login Hugging Face belum didukung.
+- **Sambungkan Blender dan Unreal Engine.** Pengaturan → Server MCP punya tombol Tambah dan panduan untuk keduanya. Blender memakai add-on komunitas, dan Unreal Engine memakai plugin eksperimental dari Epic.
+
+### Diubah
+
+- **Halaman Generate gambar lebih ringkas.** Unduhan ada di satu tempat, dan opsi lanjutan bisa dilipat.
+- **Model INT8 dan NVFP4 ditandai belum didukung**, bukan siap dipakai.
+
+### Diperbaiki
+
+- **FLUX.2 Klein, Z-Image, dan Qwen-Image 2.1 tidak lagi tampil belum lengkap** setelah semua filenya diunduh. Jika sudah pernah mengunduhnya, Anda tidak perlu mengunduh ulang.
+
 ## 1.3.8 - 22 Desember 2026
 
 Pembuatan gambar kini bawaan aplikasi, repo dan chat bisa dikelompokkan dalam proyek, dan chat panjang tetap lancar.

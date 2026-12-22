@@ -77,6 +77,7 @@ Aplikasi memperbarui dirinya sendiri: mengecek halaman Releases 10 detik setelah
 - **Membuat dokumen jadi:** PDF, DOCX, XLSX (banyak sheet, format angka, tanggal, formula), CSV, TSV, HTML, Markdown, TXT, JSON, XML, dan SVG. File baru langsung terbuka di preview.
 - **Lampirkan apa saja:** tombol penjepit, drag & drop, atau paste (termasuk screenshot), sampai 8 lampiran per pesan.
 - **Membuat dan mengedit gambar di GPU sendiri** dengan mesin bawaan (Windows), tanpa program tambahan. Minta ke agent atau ketik `/gambar <deskripsi>`. Edit dari hingga 4 gambar referensi, preview live per langkah, GPU dipilih otomatis atau manual, dan model disarankan sesuai komputer. Edit memerlukan model yang mendukungnya.
+- **Membuat model 3D (GLB)** dari gambar atau teks dengan `/3d` (Windows), untuk Blender, Unreal Engine, Unity, atau Godot. Hasilnya bisa diputar langsung di chat.
 
 ### 🔌 Model dan provider
 
@@ -191,7 +192,7 @@ Model tanpa kemampuan tool calling dinonaktifkan karena aplikasi berjalan dalam 
 - **Visible work.** A task plan, a step-by-step activity timeline, live tokens per second, clickable answers when the agent needs a decision, a real Stop, and chats that keep running in the background while you start another.
 - **Long sessions.** Automatic per-workspace memory owned by the app (switch it off or reset it in Settings → Memory), automatic context compaction, editable custom instructions, and optional automatic translation of prompts to English.
 - **Workspace and editor.** Multiple folders with or without Git, VS Code-style workspace trust and Restricted Mode, Git status markers, a Git panel, a built-in terminal, and a preview panel with a code editor, change gutter, Markdown, image, PDF, XLSX, CSV, and DOCX previews, and a sandboxed browser with DevTools.
-- **Documents and images.** Read PDF, DOCX, and XLSX up to 50 MB; create PDF, DOCX, XLSX with formulas, CSV, HTML, Markdown, JSON, XML, and SVG; attach up to 8 files; generate and edit images on your own GPU with the built-in engine on Windows (editing needs a model that supports it).
+- **Documents and images.** Read PDF, DOCX, and XLSX up to 50 MB; create PDF, DOCX, XLSX with formulas, CSV, HTML, Markdown, JSON, XML, and SVG; attach up to 8 files; generate and edit images on your own GPU with the built-in engine on Windows (editing needs a model that supports it); turn an image or description into a GLB 3D model with `/3d`.
 - **Any Anthropic-compatible endpoint.** Local servers or remote gateways with token and custom headers in one searchable model list; per-model thinking effort and format, per-model sampling with Qwen presets, no short timeouts that cut slow local models off, clear provider errors, automatic retries, and web search and fetch.
 - **Token saving.** Native prompt caching; MCP tool schemas load only when needed, keeping the starting prompt small; automatic context compaction.
 - **Skills and MCP.** A curated catalog of 52 built-in skills ships with the app and loads automatically; add your own in Settings → Skills (saved to `~/.acelogic-agent/skills`, used by Acelogic Agent only — fully separate from your Claude Code CLI/VSCode skills in `~/.claude`). MCP servers over stdio, HTTP, or SSE with one-click import from Claude Code, Claude Desktop, Cursor, Windsurf, or VS Code or from JSON files.

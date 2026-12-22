@@ -4,6 +4,26 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.9 - 22 December 2026
+
+Create 3D models from an image or a description, download image models from a Hugging Face link, and connect to Blender and Unreal Engine.
+
+### Added
+
+- **3D models for games and Blender (Windows).** Attach an image and type `/3d`, describe an object like `/3d wooden treasure chest`, or press the cube button on an image. You get a colored GLB file that you can rotate in the chat and import into Blender, Unreal Engine, Unity, or Godot. Download TripoSR (about 0.44 GB) once in Settings → Image generation. It works best for props and simple shapes; models have no rig or separate texture.
+- **Image styles.** Type `/gambar` and choose Realistic, 3D render, Unreal Engine, Game character, Game item, or Environment, then describe only the subject.
+- **Download a model from a Hugging Face link.** Paste the link in Settings → Image generation. The app detects the model, marks the version that suits your computer, and downloads the missing supporting files too. Models that require a Hugging Face sign-in are not supported.
+- **Connect Blender and Unreal Engine.** Settings → MCP servers has an Add button and a setup guide for each. Blender uses a community add-on, and Unreal Engine uses Epic's experimental plugin.
+
+### Changed
+
+- **A shorter Image generation page.** Downloads are in one place, and advanced options are folded away.
+- **INT8 and NVFP4 models are marked as not supported** instead of ready to use.
+
+### Fixed
+
+- **FLUX.2 Klein, Z-Image, and Qwen-Image 2.1 no longer show as incomplete** after all their files are downloaded. If you already downloaded them, you don't need to download them again.
+
 ## 1.3.8 - 22 December 2026
 
 Image generation is now built in, repos and chats can be grouped into projects, and long chats stay smooth.
