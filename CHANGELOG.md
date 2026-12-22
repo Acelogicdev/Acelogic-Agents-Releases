@@ -4,6 +4,35 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.8 - 22 December 2026
+
+Image generation is now built in, repos and chats can be grouped into projects, and long chats stay smooth.
+
+### Added
+
+- **Image generation on Windows without extra programs.** The image engine is installed with the app and picks your NVIDIA, AMD, or Intel GPU automatically, with the processor as a fallback. You only need a model.
+- **Point it at your model folder.** The app recognizes SDXL/Illustrious, FLUX.2 Klein, Z-Image, and Qwen-Image 2.1 models, matches the text encoder and VAE, and shows any missing file with a download button.
+- **Model and setting suggestions for your computer.** Suggested models for anime, general images, and editing, plus Fast, Balanced, and Quality presets. A short test estimates the time per image.
+- **Projects.** Save the open folders as a project, or create one from several repos. Each project keeps its own repos and chat history. Leave the name empty and it is taken from the repos.
+- **Image result buttons.** Copy an image, make a new variation, or use it as a reference for an edit. Editing needs a model that supports it.
+- **Prompt tips.** The light bulb in the message box has ready-made examples for chat, coding, and images.
+
+### Changed
+
+- **A new image animation.** The preview gets sharper with each step and shows the size and time left.
+- **"Delete all" removes only the chats in the open list**, which is the current project or "No project".
+- **The image button in the message box is now just an icon.** Hover over it to see the model.
+
+### Fixed
+
+- **Less lag.** Typing and scrolling stay responsive in very long chats and while the model writes quickly.
+- **Answers finish while the app is minimized.** Before, the text could stop and catch up only when you opened the window again.
+- **Images saved in a folder you chose still appear after a restart.** Images saved there before this version may still show as not found.
+
+### Removed
+
+- **ComfyUI support.** The built-in engine replaces it. Old ComfyUI settings are ignored, so choose your model again in Settings → Image generation.
+
 ## 1.3.7 - 21 December 2026
 
 Questions from the agent are easier to answer, and file changes are visible without opening the file.

@@ -4,6 +4,35 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.8 - 22 Desember 2026
+
+Pembuatan gambar kini bawaan aplikasi, repo dan chat bisa dikelompokkan dalam proyek, dan chat panjang tetap lancar.
+
+### Ditambahkan
+
+- **Membuat gambar di Windows tanpa program tambahan.** Mesin gambar ikut terpasang bersama aplikasi dan memilih GPU NVIDIA, AMD, atau Intel secara otomatis, dengan prosesor sebagai cadangan. Anda hanya perlu menyiapkan model.
+- **Cukup arahkan ke folder model.** Aplikasi mengenali model SDXL/Illustrious, FLUX.2 Klein, Z-Image, dan Qwen-Image 2.1, mencocokkan text encoder dan VAE, serta menunjukkan file yang kurang beserta tombol unduhnya.
+- **Saran model dan pengaturan sesuai komputer.** Ada saran model untuk anime, gambar umum, dan edit gambar, serta pilihan Cepat, Seimbang, dan Kualitas. Tes singkat memperkirakan waktu per gambar.
+- **Proyek.** Simpan folder yang terbuka sebagai proyek, atau buat proyek dari beberapa repo. Tiap proyek punya repo dan riwayat chat sendiri. Jika nama dikosongkan, nama diambil dari repo.
+- **Tombol di hasil gambar.** Salin gambar, buat variasi baru, atau pakai sebagai referensi untuk diedit. Edit memerlukan model yang mendukungnya.
+- **Tips prompt.** Tombol lampu di kolom pesan berisi contoh siap pakai untuk chat, coding, dan gambar.
+
+### Diubah
+
+- **Animasi gambar baru.** Pratinjau makin tajam di tiap langkah dan menampilkan ukuran serta sisa waktu.
+- **"Hapus semua" hanya menghapus chat di daftar yang terbuka**, yaitu proyek aktif atau "Tanpa proyek".
+- **Tombol gambar di kolom pesan kini hanya ikon.** Arahkan kursor untuk melihat modelnya.
+
+### Diperbaiki
+
+- **Lebih lancar.** Mengetik dan menggulir tetap responsif di chat yang sangat panjang dan saat model menulis cepat.
+- **Jawaban selesai walau aplikasi diminimize.** Sebelumnya teks bisa berhenti dan baru menyusul saat jendela dibuka lagi.
+- **Gambar di folder pilihan tetap tampil setelah aplikasi dibuka ulang.** Gambar yang disimpan di sana sebelum versi ini mungkin masih tampil sebagai tidak ditemukan.
+
+### Dihapus
+
+- **Dukungan ComfyUI.** Mesin bawaan menggantikannya. Pengaturan ComfyUI lama diabaikan, jadi pilih ulang model di Pengaturan → Generate gambar.
+
 ## 1.3.7 - 21 Desember 2026
 
 Pertanyaan dari agen lebih mudah dijawab, dan perubahan berkas terlihat tanpa membuka berkasnya.
