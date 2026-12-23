@@ -4,6 +4,20 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.10 - 23 December 2026
+
+Pause model downloads and continue them later, see which Hugging Face files suit your computer, and copy prompt examples.
+
+### Added
+
+- **Pause and continue image model downloads.** Press Pause while a model downloads, then Continue whenever you like. The download picks up where it stopped, even after you close and reopen the app. Cancel removes the unfinished file.
+- **Clearer Hugging Face link results.** After you check a link, the app names the file that suits your computer and its total download size. It also lists the supporting files the model needs (text encoder, VAE): which ones are in the repository, which are already on your computer, and which are downloaded automatically from elsewhere. When the repository has a matching text encoder or VAE, that file is used.
+- **Copy prompt examples.** Every prompt example in the prompt tips has a copy button, in Settings → Image generation and in the tips menu of the message box.
+
+### Fixed
+
+- **Searching for a model in the message box** no longer closes the model list as soon as you click the search field or start typing.
+
 ## 1.3.9 - 22 December 2026
 
 Create 3D models from an image or a description, download image models from a Hugging Face link, and connect to Blender and Unreal Engine.

@@ -4,6 +4,20 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.10 - 23 Desember 2026
+
+Jeda unduhan model lalu lanjutkan kapan saja, lihat file Hugging Face yang cocok untuk komputer kamu, dan salin contoh prompt.
+
+### Ditambahkan
+
+- **Jeda dan lanjutkan unduhan model gambar.** Tekan Jeda saat model sedang diunduh, lalu Lanjutkan kapan saja. Unduhan diteruskan dari bagian terakhir, meskipun aplikasi sempat ditutup dan dibuka lagi. Batal menghapus file yang belum selesai.
+- **Hasil link Hugging Face yang lebih jelas.** Setelah link dicek, aplikasi menyebut file yang paling cocok untuk komputer kamu beserta total ukuran unduhannya. Aplikasi juga menampilkan file pendukung yang dibutuhkan model (text encoder, VAE): mana yang ada di repo, mana yang sudah ada di komputer, dan mana yang otomatis diunduh dari tempat lain. Bila repo punya text encoder atau VAE yang cocok, file itu yang dipakai.
+- **Salin contoh prompt.** Setiap contoh di tips prompt punya tombol salin, di Pengaturan → Generate gambar dan di menu tips pada kotak pesan.
+
+### Diperbaiki
+
+- **Pencarian model di kotak pesan** tidak lagi langsung menutup daftar model saat kolom pencarian diklik atau mulai diketik.
+
 ## 1.3.9 - 22 Desember 2026
 
 Buat model 3D dari gambar atau deskripsi, unduh model gambar dari link Hugging Face, dan sambungkan ke Blender serta Unreal Engine.
