@@ -4,6 +4,22 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.11 - 24 December 2026
+
+Ask for images and 3D models in a normal chat message, keep typing while the agent works, and open sidebar files in File Explorer.
+
+### Added
+
+- **Queue messages while the agent works.** Send a message while the agent is still thinking or running tools, and it waits above the message box until the agent finishes, then goes out on its own. You can edit or remove queued messages. Several queued messages are sent together as one message. Press Stop and they return to the message box.
+- **Steer the agent mid-task.** Press Ctrl+Enter (Cmd+Enter on macOS) while the agent works, or the arrow on a queued message, to send it into the current work right away. The agent reads it after its current step, without stopping, so you can correct its direction along the way.
+- **Reveal in File Explorer.** Right-click a workspace folder, folder, or file in the sidebar to show it in File Explorer (Finder on macOS) or copy its path or relative path.
+
+### Changed
+
+- **Ask for images and 3D models in plain words.** Write something like "make a picture of an orange cat asleep on a sofa" or "make a 3D model of a treasure chest", and the agent creates it. You no longer need to type `/gambar` or `/3d`; both still work as shortcuts that skip the chat model.
+- **Clear advice when image generation is not ready.** If image generation is off in Settings, turned off with the image button in the message box, or no image model is chosen, the agent tells you what to turn on or choose and where.
+- **Help for `/gambar` and `/3d`.** Typing `/` lists the commands with a short explanation (press Tab to complete). After you type a command, the message box explains what it does and warns when an image model or the 3D model file is missing.
+
 ## 1.3.10 - 23 December 2026
 
 Pause model downloads and continue them later, see which Hugging Face files suit your computer, and copy prompt examples.

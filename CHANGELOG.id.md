@@ -4,6 +4,22 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.11 - 24 Desember 2026
+
+Minta gambar dan model 3D lewat chat biasa, tetap mengetik saat agen bekerja, dan buka file sidebar di File Explorer.
+
+### Ditambahkan
+
+- **Antrean pesan saat agen bekerja.** Kirim pesan ketika agen masih berpikir atau menjalankan alat, dan pesan menunggu di atas kotak pesan sampai agen selesai, lalu terkirim sendiri. Pesan antre bisa diedit atau dihapus. Beberapa pesan antre dikirim bersama sebagai satu pesan. Tekan Stop dan pesan kembali ke kotak pesan.
+- **Arahkan agen di tengah tugas.** Tekan Ctrl+Enter (Cmd+Enter di macOS) saat agen bekerja, atau tombol panah di pesan antre, untuk langsung menyisipkannya ke pekerjaan yang sedang berjalan. Agen membacanya setelah langkah saat ini tanpa berhenti, jadi arahnya bisa dikoreksi di tengah jalan.
+- **Tampilkan di File Explorer.** Klik kanan folder workspace, folder, atau file di sidebar untuk membukanya di File Explorer (Finder di macOS) atau menyalin path dan path relatifnya.
+
+### Diubah
+
+- **Minta gambar dan model 3D dengan kalimat biasa.** Tulis misalnya "buatkan gambar kucing oranye tidur di sofa" atau "buatkan model 3D peti harta karun", dan agen membuatnya. Tidak perlu lagi mengetik `/gambar` atau `/3d`; keduanya tetap bisa dipakai sebagai jalan pintas tanpa model chat.
+- **Penjelasan jelas saat generate gambar belum siap.** Bila generate gambar mati di Pengaturan, dimatikan lewat tombol gambar di kotak pesan, atau belum ada model gambar yang dipilih, agen memberi tahu apa yang perlu dinyalakan atau dipilih dan di mana.
+- **Bantuan untuk `/gambar` dan `/3d`.** Mengetik `/` menampilkan daftar perintah beserta penjelasan singkat (tekan Tab untuk melengkapi). Setelah perintah diketik, kotak pesan menjelaskan fungsinya dan memberi peringatan bila model gambar atau file model 3D belum ada.
+
 ## 1.3.10 - 23 Desember 2026
 
 Jeda unduhan model lalu lanjutkan kapan saja, lihat file Hugging Face yang cocok untuk komputer kamu, dan salin contoh prompt.
