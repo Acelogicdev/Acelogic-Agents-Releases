@@ -4,6 +4,14 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.14 - 27 December 2026
+
+Fix remote image generation failing right after it starts.
+
+### Fixed
+
+- **Remote image generation no longer fails instantly.** The engine server on the target device treated the request's `close` event as a client disconnect, but in Node that event fires as soon as the request body has been read — so every job was cancelled milliseconds after it started and the client reported "The engine device closed the connection before finishing." Disconnect detection now uses the response's `close` event together with `writableEnded`: normal streams complete (progress, then the result), and pressing Stop or losing the laptop truly cancels the job on the target device.
+
 ## 1.3.13 - 27 December 2026
 
 Run image generation on another device and have the results copied back to this one.

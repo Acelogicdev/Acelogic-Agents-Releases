@@ -4,6 +4,14 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.14 - 27 Desember 2026
+
+Perbaikan: generate gambar remote tidak lagi langsung gagal.
+
+### Diperbaiki
+
+- **Generate gambar remote tidak lagi langsung gagal.** Server mesin gambar di perangkat tujuan menganggap event `close` pada request sebagai putus koneksi klien, padahal di Node event itu menyala segera setelah body request selesai dibaca — setiap job dibatalkan beberapa milidetik setelah mulai dan klien melaporkan "The engine device closed the connection before finishing." Deteksi putus kini memakai event `close` pada response bersama `writableEnded`: stream normal tuntas (progres lalu hasil), dan tombol Stop atau putusnya laptop benar-benar membatalkan job di perangkat tujuan.
+
 ## 1.3.13 - 27 Desember 2026
 
 Jalankan generate gambar di perangkat lain dan hasilnya disalin balik ke perangkat ini.
