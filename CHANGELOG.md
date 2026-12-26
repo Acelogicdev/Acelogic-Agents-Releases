@@ -4,6 +4,14 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.13 - 27 December 2026
+
+Run image generation on another device and have the results copied back to this one.
+
+### Added
+
+- **Remote image engine across devices.** Image generation can now run on a different device (for example, a PC acting as an AI server) while you keep working in the app on your laptop. Settings → Generate image has a **Remote** group: turn on **Run the image engine on this device** to expose an HTTP server (port and token, with the LAN address and copy buttons shown), or turn on **Use another device's image engine** and enter its URL and token (with a test-connection button). The server token is created automatically the first time you enable it. With the client on, `generate_image` — from chat or `/gambar` — sends the job to the target device, which runs its own engine settings and models; the finished images are copied back to this device's output folder and appear in the composer/preview as usual. Step progress stays live while the job runs, and pressing Stop on your laptop cancels the job on the target device.
+
 ## 1.3.12 - 26 December 2026
 
 Pick the agent's avatar in Preferences, and Qwen4 models get their real reasoning-effort levels.

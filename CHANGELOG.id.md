@@ -4,6 +4,14 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.13 - 27 Desember 2026
+
+Jalankan generate gambar di perangkat lain dan hasilnya disalin balik ke perangkat ini.
+
+### Ditambahkan
+
+- **Mesin gambar remote antar perangkat.** Generate gambar bisa dijalankan di perangkat lain (misalnya PC sebagai server AI) sementara aplikasi di laptop tetap dipakai untuk kerja. Di Pengaturan → Generate gambar ada grup **Remote**: nyalakan **Jalankan mesin gambar di perangkat ini** untuk mengekspos server HTTP (port dan token, alamat LAN beserta tombol salin ditampilkan), atau **Pakai mesin gambar perangkat lain** lalu isi URL dan tokennya (dengan tombol uji koneksi). Token server dibuat otomatis saat pertama kali diaktifkan. Saat klien aktif, `generate_image` — dari chat maupun `/gambar` — mengirim job ke perangkat tujuan yang menjalankan settings dan model mesinnya sendiri; hasil gambarnya disalin balik ke folder keluaran perangkat ini sehingga muncul di composer/preview seperti biasa. Progres langkah tetap live selama job berjalan, dan tombol Stop di laptop membatalkan job di perangkat tujuan.
+
 ## 1.3.12 - 26 Desember 2026
 
 Pilih avatar agen di Preferensi, dan model Qwen4 mendapat tingkat penalarannya yang sebenarnya.
