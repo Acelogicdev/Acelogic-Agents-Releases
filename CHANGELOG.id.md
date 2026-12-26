@@ -4,6 +4,15 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.12 - 26 Desember 2026
+
+Pilih avatar agen di Preferensi, dan model Qwen4 mendapat tingkat penalarannya yang sebenarnya.
+
+### Ditambahkan
+
+- **Avatar agen yang bisa dipilih.** Bot animasi kini tampil di samping setiap jawaban agen dan di layar sambutan. Preferensi → Tampilan punya pemilih **Avatar agen** dengan lima tampilan (bentuk dan warna berbeda: kerikil biru, lingkaran toska, persegi bulat ungu, bunga merah muda, gumpalan oranye); bawaannya kerikil biru dan pilihan tersimpan di perangkat ini. Bot berkedip, melirik, dan menggerakkan mulut saat agen menjawab; di layar sambutan matanya mengikuti kursor.
+- **Tingkat penalaran model Qwen4.** Model `Qwen4-*` yang gateway-nya tidak melaporkan `allowed_options` kini mendapat pilihan effort `low`, `high`, dan `xhigh` (bawaan model `high`) sesuai kartu modelnya, bukan daftar karangan `low/medium/high`; `off` tetap lewat sakelar berpikir.
+
 ## 1.3.11 - 24 Desember 2026
 
 Minta gambar dan model 3D lewat chat biasa, tetap mengetik saat agen bekerja, dan buka file sidebar di File Explorer.

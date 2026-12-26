@@ -4,6 +4,15 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.12 - 26 December 2026
+
+Pick the agent's avatar in Preferences, and Qwen4 models get their real reasoning-effort levels.
+
+### Added
+
+- **Selectable agent avatar.** An animated bot now sits next to every agent reply and on the welcome screen. Preferences → Appearance has an **Agent avatar** picker with five looks (different shapes and colors: blue pebble, teal circle, violet squircle, pink flower, amber blob); the blue pebble is the default and your choice is stored on this device. The bot blinks, glances around, and moves its mouth while the agent answers; on the welcome screen its eyes follow your cursor.
+- **Reasoning-effort levels for Qwen4 models.** `Qwen4-*` models whose gateway reports no `allowed_options` now offer `low`, `high`, and `xhigh` (model default `high`) as their reasoning-effort choices, matching the model card instead of an invented `low/medium/high` list; `off` remains the thinking switch.
+
 ## 1.3.11 - 24 December 2026
 
 Ask for images and 3D models in a normal chat message, keep typing while the agent works, and open sidebar files in File Explorer.
