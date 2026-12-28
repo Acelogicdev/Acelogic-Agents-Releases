@@ -4,6 +4,25 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.15 - 29 Desember 2026
+
+Pilih apakah proses berpikir agen ditampilkan di chat, dan model 3D mempertahankan bagian tipis serta menghadap kamera seperti gambar sumber.
+
+### Ditambahkan
+
+- **Sakelar Tampilkan proses berpikir di Pengaturan → Chat.** Grup Tampilan punya sakelar baru **Tampilkan proses berpikir** (bawaan aktif) sebagai induk semua blok berpikir di percakapan, termasuk pratinjau berpikir pada status aktivitas; bila dimatikan semua blok berpikir disembunyikan dan hanya jawaban yang tampil. Sakelar **Buka proses berpikir saat streaming** kini hanya tampil ketika sakelar induk itu aktif.
+
+### Diperbaiki
+
+- **Model 3D tidak lagi kehilangan bagian tipis objek.** Mask subjek pada gambar berlatar polos atau bergradasi sebelumnya diambil dari saliency U²-Netp yang lemah pada struktur tipis seperti tajuk pohon, sehingga mesh hanya direkonstruksi dari sebagian objek (pohon jadi gundul tanpa daun). Subjek kini dipisahkan dengan menumbuhkan latar dari tepi gambar (flood fill dengan toleransi warna per piksel), dan U²-Netp tetap dipakai sebagai cadangan untuk latar kompleks serta gambar transparan.
+- **Mask subjek diperkuat kunci warna.** Pada gambar berlatar polos netral mask digabung dengan kunci warna (selisih kanal RGB) sehingga dedaunan dan bagian tipis yang lolos dari flood fill maupun U²-Netp tetap ikut direkonstruksi; nilai mask di bawah 0.35 dipotong supaya bayangan lantai tidak lagi menjadi skirt pipih di dasar model.
+
+### Diubah
+
+- **Orientasi GLB mengikuti gambar sumber.** Pemetaan triplane ke dunia kini menempatkan sisi depan model menghadap kamera seperti pada gambar masukan (sebelumnya terpuntir 90°), dengan dasar model di y=0 dan terpusat pada sumbu X/Z.
+- **Detail default `generate_3d_model` kini `high`.** Mesh direkonstruksi pada resolusi 256 secara default (sebelumnya 192) sehingga detail tipis seperti rumpun jarum pohon lebih terpisah; `draft` dan `standard` tetap tersedia untuk blockout yang lebih cepat.
+- **Warna vertex model 3D dinaikkan saturasinya.** Warna keluaran decoder lebih pucat dibanding gambar sumber, kini kroma tiap vertex diekspansi terhadap luminansanya (faktor 1.8, di-clamp ke rentang valid) supaya aset mendekati warna referensi.
+
 ## 1.3.14 - 27 Desember 2026
 
 Perbaikan: generate gambar remote tidak lagi langsung gagal.

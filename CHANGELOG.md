@@ -4,6 +4,25 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.15 - 29 December 2026
+
+Choose whether the agent's thinking is shown in chat, and 3D models keep their thin parts and face the camera like the source image.
+
+### Added
+
+- **Show thinking switch in Settings → Chat.** The Display group has a new **Show thinking** switch (on by default) that controls every thinking block in the conversation, including the thinking preview on the activity status; when it is off, thinking blocks are hidden and only the answer is shown. The **Show thinking expanded while it streams** switch now only appears while that master switch is on.
+
+### Fixed
+
+- **3D models no longer lose thin parts of the object.** The subject mask on plain or gradient backgrounds was previously taken from U²-Netp saliency, which is weak on thin structures like tree crowns, so the mesh was reconstructed from only part of the object (trees came out bald without leaves). The subject is now separated by growing the background inward from the image edges (flood fill with per-pixel color tolerance), and U²-Netp remains the fallback for complex backgrounds and transparent images.
+- **Subject mask reinforced with color keying.** On plain neutral backgrounds the mask is combined with color keying (RGB channel differences) so foliage and thin parts that slip through both flood fill and U²-Netp are still reconstructed; mask values below 0.35 are cut so floor shadows no longer become a flat skirt at the base of the model.
+
+### Changed
+
+- **GLB orientation follows the source image.** The triplane-to-world mapping now places the model's front side facing the camera like on the input image (previously twisted 90°), with the base at y=0 and centered on the X/Z axes.
+- **`generate_3d_model` default detail is now `high`.** The mesh is reconstructed at 256 resolution by default (previously 192) so thin details like pine needle clusters separate better; `draft` and `standard` remain available for faster blockouts.
+- **3D model vertex colors are more saturated.** Decoder output colors were paler than the source image, so each vertex's chroma is now expanded against its luminance (factor 1.8, clamped to the valid range) to bring assets closer to the reference colors.
+
 ## 1.3.14 - 27 December 2026
 
 Fix remote image generation failing right after it starts.
