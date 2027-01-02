@@ -4,6 +4,14 @@ All notable changes to Acelogic Agent (formerly Acelogic Agents). Installers are
 
 Bahasa Indonesia: [CHANGELOG.id.md](CHANGELOG.id.md)
 
+## 1.3.16 - 2 January 2027
+
+The default Electron menu bar (File, Edit, View, Window) is gone; the app UI already provides every action.
+
+### Changed
+
+- **Default Electron menu bar removed.** The built-in File, Edit, View, and Window menu no longer shows because the app's own UI provides all navigation and actions; the right-click context menu (cut, copy, paste, select all) still works.
+
 ## 1.3.15 - 29 December 2026
 
 Choose whether the agent's thinking is shown in chat, and 3D models keep their thin parts and face the camera like the source image.

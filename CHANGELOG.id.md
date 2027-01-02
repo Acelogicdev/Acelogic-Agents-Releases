@@ -4,6 +4,14 @@ Semua perubahan penting di Acelogic Agent (sebelumnya Acelogic Agents). Installe
 
 English: [CHANGELOG.md](CHANGELOG.md)
 
+## 1.3.16 - 2 Januari 2027
+
+Menu bawaan Electron (File, Edit, View, Window) dihilangkan karena seluruh aksi sudah tersedia di UI aplikasi.
+
+### Diubah
+
+- **Menu bawaan Electron dihilangkan.** Bilah menu default (File, Edit, View, Window) tidak lagi tampil karena seluruh navigasi dan aksi sudah ada di UI aplikasi sendiri; menu konteks klik kanan (potong, salin, tempel, pilih semua) tetap berfungsi.
+
 ## 1.3.15 - 29 Desember 2026
 
 Pilih apakah proses berpikir agen ditampilkan di chat, dan model 3D mempertahankan bagian tipis serta menghadap kamera seperti gambar sumber.
